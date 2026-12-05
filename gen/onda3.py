@@ -15,15 +15,18 @@ def frame(f, n=4):
     w = math.sin(ph)
     # silhueta: costas subindo da esquerda, crista enrolando, ponta (labio) caindo pra frente,
     # curva de dentro voltando ate a base da frente
-    outer = [(0, 48), (10, 41), (20, 33), (27, 24), (32, 15), (37, 9), (43, 5), (49, 3.5 + w * 0.4), (55, 5),
+    outer = [(0, 48), (0, 33), (8, 30), (18, 26), (25, 21), (32, 15), (37, 9), (43, 5), (49, 3.5 + w * 0.4), (55, 5),
              (59.5, 9), (61.5 + w * 0.5, 14), (61 + w * 0.6, 19), (58.5 + w * 0.6, 23.5)]
     inner = [(56.5, 21), (55.5, 17), (52.5, 14), (48.5, 13.5), (45, 15.5), (42.5, 19.5), (42, 24.5), (43.5, 30),
              (47, 35), (52, 39), (58, 42), (64, 44), (64, 48)]
-    img = Image.new('L', (W, H), 0); ImageDraw.Draw(img).polygon(outer + inner, fill=255)
+    img = Image.new('L', (W, H), 0)
+    ImageDraw.Draw(img).polygon(outer + [(56.5 + w * 0.5, 25.5), (56, 31), (59, 37), (64, 41), (64, 48)], fill=255)
+    hol = Image.new('L', (W, H), 0); ImageDraw.Draw(hol).polygon(inner, fill=255)
+    hollow = np.array(hol) > 0
     mask = np.array(img) > 0
     tube_img = Image.new('L', (W, H), 0)
     ImageDraw.Draw(tube_img).polygon(inner[:9] + [(55, 34), (58.5 + w * 0.6, 23.5)], fill=255)
-    tube = (np.array(tube_img) > 0) & ~mask
+    tube = (np.array(tube_img) > 0)
     depth = np.zeros((H, W), int); m = mask.copy(); k = 0
     while m.any():
         depth[m] = k; m = erode(m); k += 1
@@ -43,11 +46,19 @@ def frame(f, n=4):
             else: col = NAVY
             a[y, x] = col
     a[tube] = NAVY
-    near = tube & ~erode(erode(tube))
-    a[near] = BLUE
-    # contorno do tubo
-    te = tube & ~erode(tube)
-    a[te & (YY > 20)] = BLUE
+    rim = tube & ~erode(tube)
+    a[rim] = OUT
+    a[rim & (YY < 20)] = LIGHT   # beirada de baixo do labio iluminada
+    # parte de dentro (embaixo do tubo ate o chao): agua escura no fundo clareando ate a espuma da base
+    front = mask & hollow & ~tube
+    for y in range(H):
+        for x in range(W):
+            if front[y, x]:
+                a[y, x] = NAVY if y < 31 else (BLUE if y < 37 else (MID if y < 42 else (LIGHT if (x + y) % 3 else FOAM)))
+    for k in range(3):
+        for x in range(44, 64):
+            y = 34 + k * 3 + int((x - 44) * 0.2)
+            if 0 <= y < H and front[y, x] and (x + k + f) % 5 > 1: a[y, x] = MID if k == 0 else LIGHT
     # listras de espuma seguindo a curva (estilo Hokusai)
     for r, a0, a1, col in ((15.5, 160, 300, FOAM), (12.5, 175, 320, LIGHT), (9.5, 190, 330, LIGHT)):
         cx, cy = 50, 21
