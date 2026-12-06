@@ -115,3 +115,17 @@ for name, coins, seed, c1, c2 in (
     sparkles(bg, 2 + seed, seed)
     finish(bg, name)
 print("ok")
+
+# SUMMON RAPIDO: setas de avancar rapido douradas sobre um fundo roxo com estrelinhas
+bg = canvas((150, 80, 220), (40, 20, 80))
+arrows = Image.new("RGBA", (S, S), (0, 0, 0, 0)); px = arrows.load()
+for ox in (4, 15):
+    for y in range(8, 25):
+        h = 8 - abs(y - 16)  # meia altura do triangulo
+        for x in range(ox, ox + h + 1 + 3):
+            if x - ox <= (8 - abs(y - 16)) * 1.4:
+                px[x, y] = GOLD_L if y < 14 else (GOLD if y < 20 else GOLD_D)
+outline(arrows)
+bg.alpha_composite(arrows)
+sparkles(bg, 3, 7)
+finish(bg, "loja_summon")
