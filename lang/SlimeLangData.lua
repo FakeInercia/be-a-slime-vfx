@@ -1211,4 +1211,12 @@ return {
 {[==[-10% Summon]==],[==[-10% Summon]==],[==[-10% invocación]==]},
 {[==[PREMIUM]==],[==[PREMIUM]==],[==[PREMIUM]==]},
 {[==[BÔNUS ATIVOS na tela: Sorte (com o tempo que falta), VIP e Premium aparecem no menu e no Summon]==],[==[ACTIVE BONUSES on screen: Luck (with time left), VIP and Premium show in the menu and in Summon]==],[==[BONOS ACTIVOS en pantalla: Suerte (con el tiempo restante), VIP y Premium aparecen en el menú y en la invocación]==]},
+{[==[Entre na comunidade do jogo, digite um código e aperte RESGATAR.]==],[==[Join the game's community, type a code and press REDEEM.]==],[==[Únete a la comunidad del juego, escribe un código y pulsa CANJEAR.]==]},
+{[==[ENTRE NA COMUNIDADE DO JOGO PRA USAR CÓDIGOS!]==],[==[JOIN THE GAME'S COMMUNITY TO USE CODES!]==],[==[¡ÚNETE A LA COMUNIDAD DEL JUEGO PARA USAR CÓDIGOS!]==]},
+{[==[VOCÊ JÁ USOU ESSE CÓDIGO]==],[==[YOU ALREADY USED THIS CODE]==],[==[YA USASTE ESTE CÓDIGO]==]},
+{[==[TENTE DE NOVO DAQUI A POUCO]==],[==[TRY AGAIN IN A MOMENT]==],[==[INTÉNTALO DE NUEVO EN UN MOMENTO]==]},
+{[==[+3.000 MOEDAS! BEM-VINDO!]==],[==[+3,000 COINS! WELCOME!]==],[==[¡+3.000 MONEDAS! ¡BIENVENIDO!]==]},
+{[==[LANÇAMENTO! Todo mundo começa do zero, com ranking novo]==],[==[LAUNCH! Everyone starts from scratch, with a new leaderboard]==],[==[¡LANZAMIENTO! Todos empiezan desde cero, con ranking nuevo]==]},
+{[==[Códigos agora só funcionam pra quem está na comunidade do jogo, e cada código vale uma vez]==],[==[Codes now only work for members of the game's community, and each code works once]==],[==[Los códigos ahora solo funcionan para quien está en la comunidad del juego, y cada código vale una vez]==]},
+{[==[Use o código RELEASE e ganhe 3.000 moedas!]==],[==[Use the code RELEASE and get 3,000 coins!]==],[==[¡Usa el código RELEASE y gana 3.000 monedas!]==]},
 }
