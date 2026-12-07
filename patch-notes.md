@@ -8,6 +8,7 @@
 - **Celular:** minimapa menor, ranking da partida ao lado do minimapa e botão da ult no meio da esquerda (longe do controle de andar)
 - **Botão de pausa novo:** um slimezinho azul com o sinal de pausa no rosto, respirando
 - Baús 25% menores
+- **Carta divina na Coleção:** o painel de cada slime ganhou uma faixa dourada brilhando. Antes de achar: "ESTE SLIME TEM UMA CARTA DIVINA SECRETA!". Depois de achar numa partida: nome e efeito da carta
 - **XP durante a ult:** enquanto a ult está ativa, o XP fica guardado (a barra fica cheia) e a tela de cartas não abre no meio dela. Quando a ult acaba, sobe todos os níveis guardados de uma vez
 - **Escudo dourado:** enquanto escolhe carta ou abre baú, e por mais **1s depois**, o slime fica invencível com uma bolha dourada em volta (pisca no último segundo). Os amigos também veem o escudo
 - **Modo leve** (Configs > JOGO, pra celular fraco): esconde tiros, sons de tiro e efeitos de ult dos amigos, não desenha explosões longe de você, 1/4 da areia/neve na tela, ~1/3 dos enfeites do mapa, metade das pedras da borda e sem sombras. Nada disso muda a jogabilidade (o dano dos amigos continua igual)
