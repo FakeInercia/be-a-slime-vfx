@@ -54,6 +54,41 @@ for yy, row in enumerate(TENT):
         if ch in TC:
             kr.putpixel((xx, 2 + yy), TC[ch])
             kr.putpixel((31 - xx, 2 + yy), TC[ch])
+# + tentaculos menores entre os grandes e a coroa
+SMALL = ["..OO.",
+         ".OTSO",
+         "OTO.O",
+         "OTO..",
+         ".OTO.",
+         ".OTSO",
+         "..OTO"]
+for yy, row in enumerate(SMALL):
+    for xx, ch in enumerate(row):
+        if ch in TC:
+            for (px_, py_) in ((7 + xx, 3 + yy), (24 - xx, 3 + yy)):
+                if kr.getpixel((px_, py_))[3] == 0 or ch != "O":
+                    kr.putpixel((px_, py_), TC[ch])
+# + tentaculos saindo dos lados do corpo (enrolando pra fora)
+SIDE = [".OO",
+        "OTSO",
+        "OTO.",
+        ".OTO",
+        "..OT",
+        "..OT",
+        ".OTS",
+        "OTT."]
+for yy, row in enumerate(SIDE):
+    for xx, ch in enumerate(row):
+        if ch in TC:
+            for (px_, py_) in ((xx, 15 + yy), (31 - xx, 15 + yy)):
+                if kr.getpixel((px_, py_))[3] == 0 or ch != "O":
+                    kr.putpixel((px_, py_), TC[ch])
+# + pontinhas de tentaculo saindo embaixo
+for x0 in (6, 12, 19, 25):
+    for (dx, dy, ch) in ((0, 0, "T"), (1, 0, "S"), (-1, 1, "O"), (0, 1, "T"), (1, 1, "T"), (2, 1, "O")):
+        x, y = x0 + dx, 30 + dy
+        if 0 <= x < 32 and kr.getpixel((x, y))[3] == 0 or ch != "O":
+            kr.putpixel((x, y), TC[ch])
 # barbatana/coroa no topo da cabeca
 FIN = [".O.O.O.", "OSOSOSO", "OTTTTTO"]
 for yy, row in enumerate(FIN):

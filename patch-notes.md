@@ -1,0 +1,446 @@
+# Patch notes (Be a slime)
+
+## v1.0.4
+- **3 slimes DIVINOS novos**, no padrão de arte dos outros:
+  - **Rei Demônio:** Fúria (+1% de dano por abate, até +50%, zera após 4s sem matar). Tiro: diabinhos que perseguem, explodem e deixam fogo no chão. Ult **Despertar**: demônio gigante invencível por 6s com aura de fogo
+  - **Dragão Celestial:** +30% de dano e voa (1s sem levar encostada depois do dash). Tiro: 3 chamas azuis em cone que queimam 25% do dano em 1s. Ult **Rugido Celestial**: rugido alto que atordoa a tela e chuva de fogo azul
+  - **Kraken Abissal:** a cada 4s tentáculos prendem 3 inimigos. Tiro: jato de tinta que deixa lento e cego. Ult **Abraço das Profundezas**: tentáculos gigantes agarram e esmagam a tela toda
+- **Summon com cinemática própria:** chão racha com fogo e trono (Rei), constelação de dragão no céu (Dragão), tela afunda no mar e um olho gigante abre (Kraken)
+- **Banners:** Moedas: Glitch, Invocador, Kraken e Dragão Celestial a 0,01%. Diamante: Arcanjo e Rei Demônio a 0,2% (exclusivos), os outros divinos também podem vir
+- Cartas divinas: Coroa Infernal, Estrela Cadente, Mil Braços
+
+## v1.0.3
+- **Coop sem pausa nas cartas:** quem escolhe carta fica parado e invencível, os outros seguem jogando
+- **Lápide no coop:** fica onde o amigo caiu (o slime morto sai do mapa). Depois de 1 min vira ponto de reviver: 5s em cima e ele volta. Saindo da área, o progresso cai só 0,1s por segundo
+- **Rankings separados:** Solo só conta partidas sozinho; Duo, Trio e Squad só contam o próprio time
+- Tempo da Torre conta no tempo total do perfil
+- Setas esquerda/direita andam; ENTER não começa mais a partida
+- Contador da ult mostra o tempo certo quando a recarga diminui
+- Inimigos puxados ou levantados não machucam
+- Slime Gravidade não solta tiros das relíquias de tiro
+- Passiva na coleção mostra os números já com o bônus das estrelas
+- Campeão Dourado: chance de baú pela metade
+- **Torre com 20 bosses:** um a cada 5 andares até o 100, cada um mais forte (vida x1,3 por boss: 5 mil no andar 5, 730 mil no 100), terminando no REI DA TORRE. Não acaba mais no andar 30
+
+## v1.0.2
+- **Música calminha no menu** e som de clique em todos os botões
+- **Aviso de atualização:** quem estiver num servidor antigo vê no topo da tela "Você está atrasado! Nova atualização disponível"
+- Eventos de sorte agora valem só no Summon
+- **Torre com 100 andares:** quem vencer ganha a tag [REI DA TORRE] no chat (sem modo infinito na Torre)
+- O XP agora aparece em qualquer parte do mapa
+
+## v1.0.1
+- **CAVALEIRO DE METAL:** o boss da Torre evolui a cada aparição. Cavaleiro de Lata (desajeitado, tropeça e fica caído), Cavaleiro de Aço (investida dupla, leque de espadas e giro) e Cavaleiro Negro (investida tripla, lâminas vermelhas, espinhos das trevas e cavaleiros sombrios)
+- **Configurações novas:** tela redesenhada com Áudio, Jogo e Câmera/Mouse/Idioma. Mute separado para música, som dos tiros, som das habilidades e som do XP
+- Botão Config. com engrenagem nova girando
+
+## v1.0.0
+- **MODO TORRE:** suba andar por andar, com 1 baú e 1 nível a cada andar vencido e um boss a cada 5 andares (começando pelo Soldadinho de Metal). Inimigos sombrios e mapas novos conforme você sobe
+- **Bosses mais épicos:** ataques carregam mais devagar e batem mais forte, com tremor e impacto. Barra de vida nova com números e visual de cada boss
+- **Bosses no coop:** Duo 1 boss com 2x vida, Trio 2 bosses com 1,75x, Squad 2 bosses com 2x (vale pros bosses de 10 e 15 min também)
+- **Trilha sonora:** música para cada mapa e música de boss (dá pra desligar nas Configurações)
+- **Ranking novo:** abas SOLO, COOP, MAPAS (recorde em cada mapa e soma dos 3), SLIMES (o ranking de cada slime em cada mapa) e TORRE
+- **Balanceamento:** slime 20% mais rápido, cartas raras 15% mais fáceis, 25% menos XP depois do nível 10, Vazio carrega 3x mais devagar (metade com a carta divina)
+- **Clérigos e bardos:** runa verde ao curar e notas azuis ao dar buff
+- **Novidades repaginadas** e botão **Reportar Bug** ao lado de Códigos
+- **Código RELEASE:** 3.000 moedas para quem está na comunidade
+
+## v0.7.28
+- **LANÇAMENTO!** Todo mundo começa do zero, com ranking novo
+- **Códigos agora só funcionam pra quem está na comunidade do jogo**, e cada código vale uma vez
+- **Use o código RELEASE e ganhe 3.000 moedas!**
+
+## v0.7.27
+- **BÔNUS ATIVOS na tela:** Sorte (com o tempo que falta), VIP e Premium aparecem no menu e no Summon
+
+## v0.7.26
+- **ROBLOX PREMIUM:** quem tem Premium paga 10% a menos em todo Summon (soma com o VIP)
+
+## v0.7.25
+- **PACOTES DE DIAMANTES na Loja:** pelo triplo do preço dos pacotes de moedas, com os mesmos bônus
+- **VIP agora deixa todo Summon 10% mais barato** e dá +10% de diamantes
+- O Banner de Diamante agora custa 50 diamantes por Summon (450 no x10)
+- Menu mais organizado: os atalhos ficaram alinhados e Códigos foi pro cantinho de baixo
+- Os diamantes não ficam mais escondidos atrás das abas no Summon
+
+## v0.7.24
+- **JOGO EM 3 IDIOMAS!** Escolha Português, English ou Español pelas bandeiras nas Configurações
+- **DIAMANTES!** Uma moeda nova que cai nas partidas (mais no Deserto e ainda mais no Natal)
+- **BANNER DE DIAMANTE no Summon:** só slimes raros ou melhores, pagos com diamantes
+- **Passe SUMMON RÁPIDO na Loja:** pula a animação do Summon
+- **Como jogar com letras grandes:** WASD ou SETAS para mover, Q para a ult, Espaço ou Shift para o dash
+- **Créditos com os nomes de todos os testers.** Obrigado!
+- O Summon voltou a funcionar normalmente
+
+## v0.7.23
+- **Pacotes de moedas maiores rendem mais:** Baú de Moedas com +10% de bônus (2.750) e Tesouro de Moedas com +30% (13.000)
+
+## v0.7.22
+- **LOJA NOVA!** Abra pelo botão Loja ou clicando nas suas moedas: VIP e pacotes de moedas (em breve)
+- **VIP: +25% de moedas em toda partida**, tag [VIP] dourada no chat, nome dourado no ranking e moldura dourada no perfil
+
+## v0.7.21
+- Slime Bolha: o estouro do tiro agora é mesmo um respingo de bolha (a explosão rosa saiu de vez)
+- **Slime Supernova: cada onda e a explosão final da Estrela Viva agora tocam o som e dão o dano no mesmo instante**, mesmo se o jogo pausar
+
+## v0.7.20
+- **SONS NOVOS! 16 slimes ganharam som de ataque próprio e 17 ganharam som de ult próprio**: fogo de verdade, gelo estilhaçando, cristal de vidro, forja de lava, rugido do dragão, trovoada, laser da luz e muito mais
+- **Slime de Terra: o Terremoto agora abre uma fenda gigante atravessando o mapa**
+- Slime Supernova: cada onda de choque da Estrela Viva tem seu estrondo, no ritmo da ult
+- Slime Bolha: o acerto agora é um respingo de bolha (sem a explosão rosa)
+- Slime Aurora: o ataque básico usa o brilho da ult, bem mais baixinho
+
+## v0.7.19
+- **Inimigos redesenhados: contorno escuro e sombra embaixo dos pés**, bem mais fáceis de ver no chão
+- **Inimigos na última evolução (10+ min) ficam maiores, com brilho e faíscas em volta**
+- Inimigos piscam em branco ao levar dano e dão pulinhos ao andar
+- **Campeão Dourado com dourado brilhante de verdade e aura dourada**
+
+## v0.7.18
+- **Perfil e ranking agora mostram sua posição exata até o top 100.** Abaixo disso aparece uma estimativa por faixa (TOP 500, TOP 1000...)
+
+## v0.7.17
+- **PERFIL!** Clique no seu nome no topo do menu para ver suas partidas, vitórias, recordes, abates, bosses, coleção e sua colocação no ranking
+
+## v0.7.16
+- **Conquistas novas: a página do fichário foi refeita**, com categorias, medalhas de Bronze, Prata, Ouro e Divina e as quase prontas no topo
+- **26 conquistas novas (56 no total)**, incluindo cartas divinas e coop
+- **9 relíquias agora são liberadas por conquistas**: Ímã de Gosma, Gosma Ricocheteira, Sino do Caos, Gosma Primordial, Slime Fantasma, Espinhos de Gel, Coroa de Gosma, Coração de Geleia e Laço de Amizade
+- Enciclopédia agora pode ser completada e Todos os Slimes conta os slimes novos
+
+## v0.7.15
+- **11 RELÍQUIAS NOVAS:** Gota de Orvalho, Sapatilha de Gel, Ímã de Gosma, Gosma Ricocheteira, Espinhos de Gel, Coração de Geleia, Sino do Caos, Slime Fantasma, Coroa de Gosma, Gosma Primordial e Laço de Amizade (coop)!
+- Tempestade de Gotas: agora caem gotas de veneno que estouram num respingo de chuva.
+
+## v0.7.14
+- **COOP: ALTAR DE RESSURREIÇÃO!** 3 minutos depois de um amigo cair, nasce um altar dourado onde ele morreu. Fique 10s parado em cima dele para revivê-lo!
+
+## v0.7.13
+- **Balanceamento das relíquias:**
+- Gosto de Multidão: +1,5% de dano por inimigo perto (era 3%).
+- Leque de Gosma agora é Épica.
+- Casco Espelhado: devolve 40% do dano recebido (era 100%).
+- Sanguessuga: no máximo 15% do dano vira vida.
+- Pele Imortal: só dá pra ter 1.
+- Ampulheta Mole: -12% na recarga da ult (era 8%). Casca Mole: -10% de dano recebido (era 6%).
+- Fôlego de Geleia: agora também dá +5% de velocidade sempre.
+- Colecionador: +2% de dano por ponto de raridade (era 1,2%).
+
+## v0.7.12
+- **Fichário: aba nova DIVINAS** com as 31 cartas divinas. Elas ficam escondidas até você conseguir cada uma!
+- A carta divina agora aparece em destaque, com um brilho dourado atrás.
+
+## v0.7.11
+- Slime Supernova: o dano da Estrela Viva agora sai junto com cada explosão (e são 5 explosões com a carta Nova Eterna).
+- Slime Supernova: as explosões da Estrela Viva dão mais dano.
+- Slime Arcanjo: o raio de luz do Juízo Final agora cai certinho em cima do inimigo.
+
+## v0.7.10
+- **Ranking novo para o COOP:** abas DUO, TRIO e SQUAD com o melhor tempo de cada time!
+- Slime Arcanjo: no Juízo Final cada inimigo ganha UM raio de luz que fica nele até dar todo o dano.
+
+## v0.7.9
+- **CARTAS DIVINAS!** Cada slime tem sua própria carta divina, tão rara quanto as míticas, que muda o tiro, a passiva ou a ult dele. Só aparece pro slime que você está usando!
+- Slime da Água: com a carta Maremoto vêm duas tsunamis, uma de cada lado, que se chocam no meio.
+- Slime Glitch: com a carta Erro Fatal os tiros podem apagar inimigos num glitch.
+- **Slime Multiverso:** cada portal agora mira num inimigo diferente (o mais perto, o mais perigoso, o de mais vida, o mais longe e o de menos vida).
+- Slime Multiverso: portais novos em pixel art e as 3 cópias da ult têm 5 portais cada.
+
+## v0.7.8
+- Relíquia Soco Pesado removida (tiros não empurram mais os inimigos).
+- Pele Elástica: agora só dá pra ter 1 e dá 0,1s de invencibilidade ao levar dano.
+- O Arquimago não recupera mais vida do nada (os Clérigos não curam mais bosses).
+- **Arquimago e Rainha das Lâminas com 3x mais vida e Rei Paladino com 6x mais vida.**
+- Bardos mais fortes: deixam a horda bem mais rápida e numa área maior.
+
+## v0.7.7
+- **Quem joga pela primeira vez agora começa com 1.000 moedas!**
+
+## v0.7.6
+- **Slime Arcanjo — JUÍZO FINAL redesenhado:** um sol sagrado surge no céu, um círculo dourado gira embaixo de você e pilares de luz caem em cada inimigo.
+- **Slime Aurora — VÉU DA AURORA:** agora é uma cortina de aurora boreal (verde, roxa e rosa) varrendo a tela.
+- Slime Glitch: som do tiro bem mais baixo.
+
+## v0.7.5
+- **Slime da Água — TSUNAMI redesenhada:** ondas gigantes enrolando com crista de espuma branca, sempre viradas pra onde vão, correndo em cima de água e espuma.
+- Slime Bolha: som do tiro bem mais baixo e suave.
+
+## v0.7.4
+- **Slime Bolha: o tiro agora é uma bolha transparente que muda de cor**, balança no ar e estoura com som de bolha!
+
+## v0.7.3
+- **Slime da Água — TSUNAMI nova em pixel art:** um paredão de onda com espuma atravessa a tela com água correndo atrás e quebra em espirros no fim.
+- Slime Magnético: o campo do Ímã agora aparece na hora em que você usa a ult.
+
+## v0.7.2
+- Slime Gravidade: no Esmagamento os inimigos sobem bem mais alto e despencam com tudo no chão.
+- **Slime Supernova: durante a Estrela Viva você corre 3x mais rápido.**
+
+## v0.7.1
+- **Efeitos novos em pixel art!** Cada elemento agora tem sua própria explosão: o gelo estilhaça, a água espirra, o buraco negro suga tudo pra dentro, o raio solta faíscas elétricas, as plantas soltam folhas e muito mais.
+- Faíscas de acerto e anéis de onda redesenhados.
+- O teleporte do Mago agora mostra um círculo mágico de verdade no chão.
+
+## v0.7.0
+- **Slime Gravidade — nova ult ESMAGAMENTO:** todos os inimigos da tela flutuam no ar parados... e caem de uma vez levando muito dano (bosses ficam lentos).
+- **Slime Buraco Negro — HORIZONTE DE EVENTOS novo:** o buraco engole os inimigos e CRESCE a cada um. No fim dispara um jato de luz, mais forte quanto mais ele comeu.
+- Slime Buraco Negro no celular: o buraco nasce no maior monte de inimigos e o jato mira onde você tocar.
+- **Slime Supernova — nova ult ESTRELA VIVA:** você vira uma estrela invencível por 5s, solta 3 ondas de choque que empurram e queimam e no fim explode a tela inteira.
+
+## v0.6.9
+- Coop: quem está assistindo agora mira os tomates com uma mirinha vermelha.
+- Partidas com o MODO TESTE ligado não contam pro ranking nem pro recorde.
+
+## v0.6.8
+- Coop: quando alguém pausa o jogo, todo mundo fica parado e aparece AGUARDANDO "fulano pausou".
+
+## v0.6.7
+- **Celular:** as ults que seguem o mouse (Furacão, Bolha, Colapso, Buraco Negro, Raio Celestial, Tsunami...) agora miram sozinhas no monte de inimigos mais cheio. Encostar o dedo na tela mira onde você tocar.
+- Celular: o Slime do Vazio ganhou o botão ORBE (segure pra carregar, solte pra disparar).
+
+## v0.6.6
+- **Ressurreição do Arcanjo nova:** ele sobe brilhando num pilar de luz, asas gigantes surgem atrás dele e ele desce revivendo numa explosão de luz sagrada!
+
+## v0.6.5
+- Coop: a recarga da ult e do dash para de correr na tela enquanto alguém escolhe carta ou abre baú.
+- **Segure TAB:** além das relíquias, agora mostra os STATUS do seu slime (dano, vida máxima, velocidade de tiro, crítico, recarga da ult e muito mais).
+- **Ranking da partida** no canto da tela: dano e abates de cada jogador ao vivo.
+
+## v0.6.4
+- Slime Gravidade: a aura dá dano bem mais rápido, e fica ainda mais rápida com velocidade de tiro.
+- Quando tem inimigo demais em volta, os novos começam a nascer um pouco mais longe.
+
+## v0.6.3
+- A aura do Slime Gravidade (e os efeitos das ults no chão) não entram mais embaixo do chão.
+- Slime Gravidade: a aura dá dano sem som nem animação de tiro.
+- O ponto de nascer não deixa mais o slime mais alto que o resto do mapa.
+
+## v0.6.2
+- Eventos de SORTE deixavam as cartas e os baús raros demais. Agora a sorte do evento vale com tudo no Summon e só um pouquinho nas cartas e baús.
+
+## v0.6.1
+- **Slime Gravidade não atira mais:** a AURA GRAVITACIONAL esmaga todo mundo dentro dela e deixa 60% mais lento. Passiva nova: +25% de vida.
+- **Nova ult Colapso Gravitacional:** uma singularidade no mouse suga e gira todos os inimigos e explode no fim.
+- **Carta nova: Gosma Gorda!** Aumenta o tamanho de tiros, explosões, buracos negros, auras e golpes.
+- Slimes corpo a corpo: alcance aumenta a distância do golpe e tamanho deixa o golpe mais largo.
+
+## v0.6.0
+- **NOVO SLIME DIVINO: SLIME ARCANJO!** Só aparece no Summon (0,01%).
+- Atira um leque de penas de luz douradas que perseguem os inimigos.
+- **Ressurreição:** uma vez por partida, quando você morreria, volta com metade da vida numa explosão de luz sagrada.
+- **Ult Juízo Final:** o céu se abre, lanças de luz chovem em todos os inimigos e os bosses levam um raio sagrado gigante.
+- Se ele sair no Summon, os céus se abrem e o Arcanjo desce abrindo as asas!
+
+## v0.5.7
+- **A raridade SECRETO agora se chama DIVINO**, com cor dourada brilhante.
+- Na roleta do Summon, os slimes PRISMÁTICOS e DIVINOS têm borda colorida mudando de cor.
+- As chances do Summon na tela agora mostram a sorte do evento na hora.
+
+## v0.5.6
+- **Eventos de SORTE agora valem de verdade no Summon:** com 5X as raridades altas ficam 5 vezes mais fáceis, e com sorte muito alta comum e incomum nem aparecem mais.
+
+## v0.5.5
+- Eventos de SORTE agora mostram um trevo de 4 folhas brilhando na tela com o multiplicador.
+
+## v0.5.4
+- **Eventos de SORTE:** quando estiver ativo, aparece no topo da tela e Summon, baús e cartas ficam mais raros.
+- **Slime da Água: nova ult TSUNAMI!** Uma onda gigante atravessa a tela e carrega todos os inimigos com ela.
+- Slime Buraco Negro: o tiro e a ult agora mostram um buraco negro de verdade, com disco de luz girando.
+- A aura do Slime Gravidade e a runa de teleporte do Mago agora ficam deitadas no chão.
+
+## v0.5.3
+- **Celular:** novo botão redondo de DASH no canto da tela, que enche enquanto recarrega.
+- **Coop:** JOGAR DE NOVO puxa todo mundo da partida de volta pro mapa, com tempo zerado e sem inimigos.
+
+## v0.5.2
+- **Se o Slime Invocador sair no Summon:** rituais mágicos se desenham pela tela, se juntam num círculo gigante e o Invocador surge num pilar de luz com mini slimes girando!
+
+## v0.5.1
+- Na coleção, a borda dos slimes PRISMÁTICOS fica trocando de cor em arco-íris (e a dos SECRETOS pisca).
+
+## v0.5.0
+- **Slime de Vento:** o Furacão agora segue o seu mouse! Leve ele pra onde quiser.
+- **Slime Planta:** raízes brotam do chão e enrolam os inimigos em vinhas.
+- **Slime Bolha:** a ult virou uma BOLHA GIGANTE que prende todo mundo e estoura em bolhinhas.
+- **Slime de Cristal:** cristais de verdade caem do céu e estilhaçam nos inimigos.
+- **Slime Estelar:** nova ult Chuva de Estrelas, com estrelas cadentes atravessando a tela.
+- **Slime Supernova:** a estrela se comprime puxando tudo e EXPLODE em luz branca.
+- **Slime Gravidade:** o campo agora deixa os inimigos 50% mais lentos e é maior. Big Bang com implosão e onda de choque.
+- **Slime do Vazio:** segure o clique pra carregar um orbe gigante! Dimensão do Vazio com tela nova.
+- **Slime Multiverso:** sai um tiro de cada portal.
+- **Slime Invocador:** não atira mais, invoca aliados a cada 3s que ficam mais fortes com os seus status.
+- **Slime Aurora:** o tiro deixa uma fita de luz ondulante na cor da fase.
+- Eclipse Sombrio sem a lua no céu.
+- **Novo ranking: TEMPO TOTAL jogado.**
+- Configurações: botão de volume do som.
+- Som de pegar XP trocado por um sininho brilhante mais suave.
+
+## v0.4.6
+- **Coop bem melhor:** quando um amigo escolhe carta ou abre baú, todo mundo fica parado e aparece AGUARDANDO com o nome dele.
+- Coop: a barra de XP e o nível agora são sempre iguais pra todo mundo.
+- Coop: cada jogador pega o seu baú (o baú fica no chão até todos pegarem). Baús caem com metade da frequência no coop.
+- **Coop: quem morre vira espectador** e pode clicar na tela pra jogar TOMATES nos inimigos!
+- A recarga da ult e do dash não corre mais enquanto você escolhe carta ou abre baú.
+- JOGAR DE NOVO agora repete o mesmo mapa.
+- Recarga da ult: cartas e relíquias juntas reduzem no máximo 50%.
+- Configurações: a distância da câmera fica salva, opção de pular a animação do Summon e cor do mouse (verde, roxo ou azul).
+- Quem tem o modo teste pode ligar e desligar ele nas configurações.
+- O Trenó do Papai Noel agora joga enfeites verdes de cura e bombas de Natal.
+- **Ults com visual próprio:** Maré, Erupção, Terremoto, Tempestade de Areia e Congelar.
+- Rio de Lava bem mais largo e dura mais. Raio Celestial com o dobro da largura e muito mais alcance.
+
+## v0.4.5
+- Executor Gelatinoso: agora só executa inimigos que já estão abaixo de 20% de vida (antes matava inimigos com muito mais vida). Mesmo com várias cópias, nunca passa de 20%.
+
+## v0.4.4
+- **Slime das Sombras ganhou uma ult nova: Eclipse Sombrio!** O céu escurece em roxo, uma lua negra surge e as sombras caçam os inimigos, marcando todos pra levarem muito mais dano.
+- Slime das Sombras: todo inimigo que morre agora explode numa sombra roxa bem mais forte.
+- **Coop: todo mundo vê as ults e os efeitos de tela dos amigos** (Eclipse, Tempo Parado, Glitch, Vazio), com o nome de quem usou.
+
+## v0.4.3
+- **Todos os slimes agora têm som:** cada elemento tem seu tiro (pop, zap, whoosh, espada...) e cada ult tem seu efeito sonoro.
+- **Slime do Tempo:** ao parar o tempo, a tela fica em sépia, um relógio gigante aparece e dá pra ouvir o tique-taque. Inimigos parados ganham um reloginho em cima.
+- Slime Bolha mais forte: bolhas maiores e com mais dano, +15% de dano e a ult prende 14 inimigos.
+- Slime Venenoso mais fraco: o veneno acumula menos e espalha menos.
+
+## v0.4.2
+- **Pegar XP agora faz plim!** Cada cor tem seu som, e pegando vários seguidos o som vai subindo.
+- No modo teste, trocar de slime agora também troca a passiva (ex.: a cura por abate do Slime de Sangue).
+
+## v0.4.1
+- **Modo teste secreto:** com o código certo aparece um botão TESTE na partida para trocar de slime, pegar relíquias, chamar bosses e muito mais (partidas assim não entram no ranking).
+- Subir de nível voltou a funcionar normalmente.
+
+## v0.4.0
+- **MODO COOP!** Crie uma sala, passe o código e jogue com até 4 amigos. Vocês sobem de nível juntos, pegam os baús juntos e escolhem as cartas ao mesmo tempo.
+- Jogar sozinho agora abre uma partida só sua: ninguém mais entra no meio.
+- Slime de Sangue cura um pouco mais a cada abate.
+
+## v0.3.4
+- Slime de Sangue: as garras não curam mais a cada golpe (a cura por abate continua).
+
+## v0.3.3
+- **Novo slime SECRETO: Slime Invocador!** Abre portais e invoca mini slimes aliados sem parar, e os inimigos que ele derrota voltam como zumbis do seu lado. Só aparece no Summon...
+- O Slime Rei Dourado foi substituído pelo Invocador (quem tinha o Rei ganhou o Invocador).
+
+## v0.3.2
+- Os slimes **SECRETOS** agora podem sair no Summon... com 0,01% de chance. Boa sorte!
+- Se o Slime Glitch sair no Summon, a tela inteira buga antes de ele aparecer gigante.
+
+## v0.3.1
+- Baús caem com metade da frequência: cada baú vale mais!
+
+## v0.3.0
+- **Nova raridade: SECRETO!** Dois slimes que não saem no Summon... você vai ter que descobrir como conseguir.
+- **Slime Glitch:** tiros bugados que se duplicam e teleportam, e a ult CRASH, que trava o jogo e apaga metade dos inimigos.
+- **Slime Rei Dourado:** mais moedas no fim da partida, moedas que quicam e a ult Chuva de Ouro.
+- **Corpo a corpo:** os slimes de Terra, Metal Vivo e Sangue agora lutam de perto: soco que empurra, serras girando e garras que roubam vida.
+- As setas das investidas dos bosses agora apontam para o lado certo.
+
+## v0.2.7
+- **Carta nova: Gosma Apressada!** Sua ult recarrega mais rápido.
+- A carta Gosma da Sorte ganhou um desenho novo com trevo de quatro folhas.
+- As Gotas Orbitais giram bem mais longe do slime.
+- O menu ficou mais limpo: as novidades agora ficam no botão da versão.
+
+## v0.2.6
+- O Slime Aurora agora muda de cor de verdade: fica verde, azul e roxo junto com o poder de cada cor.
+
+## v0.2.5
+- Os tiros do Slime Aurora ficaram maiores e brilhantes, com a cor bem forte.
+- Os ícones de status agora aparecem em cima da cabeça dos inimigos.
+- A Rainha não dá mais investidas enquanto você escolhe uma carta.
+
+## v0.2.4
+- **Agora dá pra ver o que está acontecendo com cada inimigo:** caveirinha quando está envenenado, foguinho quando está queimando, floco de neve quando está congelado e espiral quando está lento.
+- **Curas brilham:** cruzinhas verdes sobem em volta do slime na ult de cura, no Oásis e nos presentes verdes.
+
+## v0.2.3
+- Os tiros dos bosses viraram **orbes brilhantes**, e as lâminas da Rainha giram no ar.
+- **Raios de verdade!** Os ataques elétricos agora são raios em zigue-zague piscando.
+- As poças borbulham no chão, e os redemoinhos e o Buraco Negro giram em espiral.
+- O Cometa de Gosma cai como um meteoro em chamas, e a Tempestade de Gotas chove gotinhas de gosma.
+
+## v0.2.2
+- **Efeitos novos em pixel art!** As explosões agora são nuvens animadas que se desfazem em fumaça, na cor de cada poder.
+- Os ataques dos bosses mostram um alvo no chão que vai enchendo até o impacto, e as investidas mostram setas no caminho.
+- Cada acerto solta uma faísca, e os críticos brilham em dourado.
+
+## v0.2.1
+- **O Slime Aurora ficou muito mais forte!** Agora ele muda de cor a cada 8 segundos: verde dá mais dano e cura, azul atira mais rápido e roxo acerta mais críticos.
+- Os tiros do Aurora mudam com a cor: o verde envenena, o azul deixa lento e o roxo marca o inimigo.
+- **Nova ult do Aurora:** uma cortina de luz colorida varre a tela, destrói os inimigos, cura você e te protege por 5 segundos.
+
+## v0.2.0
+- **Menu novinho!** Mais colorido, com seu avatar do Roblox, seu recorde e suas moedas lá em cima.
+- **Ranking repaginado:** veja o pódio dos melhores jogadores e com qual slime cada um bateu o recorde.
+- **Classificação completa:** o top 10 de tempo e de abates, e onde você está nela.
+
+## v0.1.9
+- O mapa de Gelo entrou no clima: agora é **NATAL**! Enfrente Elfos Travessos, Renas Velozes e Soldados Quebra-Nozes.
+- O **Trenó do Papai Noel** passa jogando presentes: o verde cura e dá XP, o vermelho explode!
+- Cada mapa agora tem sua dificuldade: Campo NORMAL, Deserto DIFÍCIL e Natal EXTREMO.
+- Os inimigos ficam bem mais fortes com o tempo. Prepare-se!
+- Os bosses agora têm o triplo de vida.
+- Nova opção nas configurações: mirar o tiro com o mouse.
+- O Mago não teleporta mais enquanto você abre um baú, e uma runa no chão mostra onde ele vai aparecer.
+
+## v0.1.8
+- **Mapas novos!** Escolha entre Campo, Deserto e Gelo ao apertar JOGAR.
+- **Deserto:** libera com recorde de 5:00 e dá mais moedas. Cuidado com a Tempestade de Areia e procure o Oásis pra se curar.
+- **Gelo:** libera com recorde de 10:00 e dá ainda mais moedas. Enfrente a Nevasca e fuja da Chuva de Estalactites.
+- Menu com moedas no topo e um ranking com os melhores jogadores.
+
+## v0.1.7
+- Melhorias por dentro do jogo pra deixar tudo mais estável.
+- Os códigos de moedas agora funcionam pra todo mundo.
+
+## v0.1.6
+- **Novo inimigo: o Ladrão Dourado!** Ele aparece de vez em quando e sai correndo. Pegue antes que fuja e ganhe um baú.
+- Quando você ganha uma relíquia, agora aparece o desenho dela.
+- Leque de Gosma, Gosto de Multidão e Prisma Absoluto ganharam desenhos novos.
+
+## v0.1.5
+- As 60 relíquias ganharam desenhos novos em pixel art (com gosma!).
+- O Slime Gravidade mostra uma aura roxa com o alcance da Repulsão.
+- O Raio Celestial do Slime de Luz agora sai certinho de dentro do slime.
+
+## v0.1.4
+- O chão não cobre mais os inimigos, as poças e os avisos.
+- A Marca Sombria do Slime das Sombras voltou a aparecer nos inimigos.
+- As poças, como o Rio de Lava, voltaram a aparecer.
+- O arqueiro agora atira flechas de verdade.
+- A última evolução dos inimigos ficou com o visual mais limpo.
+- Os inimigos soltam partículas da própria cor quando morrem.
+- Ao acelerar o baú, dá pra ver a relíquia por mais tempo.
+- Modo infinito dá 50% a mais de moedas.
+
+## v0.1.3
+- Inimigos e bosses agora seguram as armas na mão.
+- O arqueiro tem arco e aljava, e o esqueleto ganhou um punho de osso.
+
+## v0.1.2
+- A tela de configurações voltou a funcionar.
+- Letras com acento não aparecem mais estranhas.
+- Menu e Summon mais limpos.
+
+## v0.1.1
+- **Slime do Vazio:** o tiro cresce a cada acerto, e a ult leva você pra dimensão do vazio.
+- **Slime Gravidade:** agora empurra os inimigos pra longe.
+- **Slime de Luz:** a ult é um raio de luz que segue o mouse.
+- **Slime Multiverso:** os tiros saem de portais coloridos, cada cor com um poder diferente.
+- O Roll virou **Summon**, com banners.
+- O XP agora vem em orbes coloridos.
+- Barra de XP e minimapa em lugares novos.
+- Passe o mouse na ult pra ver o que ela faz.
+- Novas opções: tirar o tremor da tela e pular a animação do baú.
+- Ajustes nas relíquias Explosão Viscosa e Mochila Aberta e no Dragão.
+- Os baús ficam mais raros com o tempo.
+- As pedras grandes agora bloqueiam o slime.
+- Os tiros já saem na direção certa.
+
+## v0.1
+- 28 slimes elementais, cada um com seu tiro e sua ult.
+- 60 relíquias, 30 conquistas e um fichário pra colecionar.
+- Muitos inimigos e 3 bosses.
+- Aba de códigos.
