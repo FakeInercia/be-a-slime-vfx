@@ -7,6 +7,7 @@
 - **Celular:** minimapa menor, ranking da partida ao lado do minimapa e botão da ult no meio da esquerda (longe do controle de andar)
 - **Botão de pausa novo:** um slimezinho azul com o sinal de pausa no rosto, respirando
 - Baús 25% menores
+- **Pausa:** botão novo **RELÍQUIAS E STATUS** abre a tela do TAB com o jogo pausado (com VOLTAR, ótimo pro celular). O botão de pausa e o menu de pausa seguem a cor da setinha escolhida nas Configs (verde, roxo ou azul)
 - **Bug:** Jogar → mapa às vezes voltava pro menu e precisava clicar de novo (o aviso do servidor chegava antes da tela estar pronta)
 - **Bug:** a lápide do coop não aparecia (era criada fora do mapa)
 
