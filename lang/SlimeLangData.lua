@@ -504,6 +504,7 @@ return {
 {[==[Divinos novos: som nos tiros, asas no voo e tentáculos em pixel art]==],[==[New divines: shot sounds, wings when flying and pixel art tentacles]==],[==[Divinos nuevos: sonido en los disparos, alas al volar y tentáculos en pixel art]==]},
 {[==[Dragão]==],[==[Dragon]==],[==[Dragón]==]},
 {[==[Duas adagas rápidas de uma vez]==],[==[Two quick daggers at once]==],[==[Dos dagas rápidas a la vez]==]},
+{[==[Durante a ult o XP fica guardado e você só sobe de nível quando ela acaba]==],[==[During your ult, XP is stored and you only level up when it ends]==],[==[Durante tu ulti el XP se guarda y solo subes de nivel cuando termina]==]},
 {[==[Dê 100 dashes numa partida]==],[==[Dash 100 times in one match]==],[==[Haz 100 dashes en una partida]==]},
 {[==[EM BREVE]==],[==[COMING SOON]==],[==[PRÓXIMAMENTE]==]},
 {[==[ENTRAR]==],[==[JOIN]==],[==[ENTRAR]==]},
