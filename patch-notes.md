@@ -1,5 +1,10 @@
 # Patch notes (Be a slime)
 
+## v1.0.5
+- **Bug do tempo parado no coop:** se um amigo pausava e desistia pelo menu de pausa, o tempo travava pra quem continuava jogando ("O TEMPO NÃO ESTÁ CORRENDO"). Agora só quem está jogando pode pausar a partida
+- Sorte do evento fica na mesma linha do VIP no Summon e não aparece mais durante a partida (só vale pro Summon)
+- Novidades mostram os divinos novos só com nome e sombra (sem revelar o kit)
+
 ## v1.0.4
 - **3 slimes DIVINOS novos**, no padrão de arte dos outros:
   - **Rei Demônio:** Fúria (+1% de dano por abate, até +50%, zera após 4s sem matar). Tiro: diabinhos que perseguem, explodem e deixam fogo no chão. Ult **Despertar**: demônio gigante invencível por 6s com aura de fogo
