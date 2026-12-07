@@ -4,6 +4,7 @@
 - **Bug do tempo parado no coop:** se um amigo pausava e desistia pelo menu de pausa, o tempo travava pra quem continuava jogando ("O TEMPO NÃO ESTÁ CORRENDO"). Agora só quem está jogando pode pausar a partida
 - Sorte do evento fica na mesma linha do VIP no Summon e não aparece mais durante a partida (só vale pro Summon)
 - Novidades mostram os divinos novos só com nome e sombra (sem revelar o kit)
+- **Divinos novos:** tiros com som (diabinho de fogo, sopro azul, jato de tinta borbulhando), asas de dragão em pixel art batendo durante o voo do Dragão Celestial e tentáculos do Kraken redesenhados em pixel art (saem de um buraco no chão, balançam com a ponta enrolada e afundam)
 
 ## v1.0.4
 - **3 slimes DIVINOS novos**, no padrão de arte dos outros:

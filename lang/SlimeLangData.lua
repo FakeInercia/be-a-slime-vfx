@@ -490,6 +490,7 @@ return {
 {[==[Diamantes]==],[==[Diamonds]==],[==[Diamantes]==]},
 {[==[Digite um código e aperte RESGATAR.]==],[==[Type a code and press REDEEM.]==],[==[Escribe un código y pulsa CANJEAR.]==]},
 {[==[Dimensão do Vazio]==],[==[Void Dimension]==],[==[Dimensión del Vacío]==]},
+{[==[Divinos novos: som nos tiros, asas no voo e tentáculos em pixel art]==],[==[New divines: shot sounds, wings when flying and pixel art tentacles]==],[==[Divinos nuevos: sonido en los disparos, alas al volar y tentáculos en pixel art]==]},
 {[==[Dragão]==],[==[Dragon]==],[==[Dragón]==]},
 {[==[Duas adagas rápidas de uma vez]==],[==[Two quick daggers at once]==],[==[Dos dagas rápidas a la vez]==]},
 {[==[Dê 100 dashes numa partida]==],[==[Dash 100 times in one match]==],[==[Haz 100 dashes en una partida]==]},

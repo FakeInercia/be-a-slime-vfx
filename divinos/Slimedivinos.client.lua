@@ -193,68 +193,86 @@ end
 ----------------------------------------------------------------
 -- TENTACULOS (passiva e ult do Kraken)
 ----------------------------------------------------------------
+-- desenhos em pixel art dos efeitos (tentaculo do Kraken e asas do Dragao), gerados por divinos/fx.py
+local FX_ART = {
+	fx_asa1 = { s = 80, p = "f5de9b,0a1440,16307a,3a5ad8,1e4ab8,2a6ae0,7af0ff,ffffff", r = ".80/.80/.80/.80/.10A.58A.10/.11A.56A.11/.11B2.54B2.11/.10BC2B.52BC2B.10/.9BC4B.50BC4B.9/.8BC5B.50BC5B.8/.7BCDC5B.48BC5DCB.7/.7BC2EC4B.48BC4EC2B.7/.6BCDCEC5B.46BC5ECDCB.6/.5BCDCE2C2EC3B.44BC3EC2E2CDCB.5/.4BCD2CECE2CEC2B.44BC2ECE2CECD2CB.4/.3BCD3CECE2CEC3B.42BC3ECE2CECD3CB.3/.2BCD3CE2CE2CE2C3B.40BC3E2CE2CE2CD3CB.2/.2BCD3CE2CE2CE2FC2B.40BC2FE2CE2CE2CD3CB.2/.BCD2BCE3CE3CE2C3B.38BC3E2CE3CE3CBD2CB./BCB4CE2GCE3CE2FC2B.38BC2FE2CE3CGE2CB4CB/.B.2BCE4CE3CEHEC3B.36BC3EHECE3CE4CB.2B./.4BCE4CE3CE3FC3B.34BC3FE3CE3CE4CB.4/.4BCE4CE4CE3FC2B.34BC2FE3CE4CE4CB.4/.3BCE5CE4CE3FC3B.32BC3FE3CE4CE5CB.3/.3BCE3BECE4CE4FC3B.30BC3FE4CE4CEBE3CB.3/.2BCE3B2ECE4CE4F2C2B.30BC2F2E4CE4CEB2E3CB.2/.2BCEB2.BECE5CE3F2C3B.28BC3F2E3CE5CEB.B2ECB.2/.BCEB.3BECHE4CE4F2C2B.28BC2F2E4CE4HCEB.3BECB./.BCB.4BCE6CE4F2C3B.26BC3F2E4CE6CB.4BCB./.2B.5BCE6CE5F2C3B.24BC3F2E5CE6CB.5B.2/.8BCE4BECE5F3C2B.24BC2F3E5CEBE4CB.8/.8BCE3B2E2CE5F2C3B.22BC3F2E5CE2B2E3CB.8/.8BCE2B.2BECE5F3C3B.20BC3F3E5CEB.2BE2CB.8/.8BCB2.3BECEGE4F3C2B.20BC2F3E4GECEB.3B2CB.8/.8BCB.5BCE6F3C3B.18BC3F3E6CB.5BCB.8/.9B.6BECE5F4C2B.18BC2F4E5CEB.6B.9/.16BECE6F3C3B.16BC3F3E6CEB.16/.17BCE6F4CB.18BCF4E6CB.17/.17BCE7F3B.20BF3E7CB.17/.18BCE6F3B.20BF3E6CB.18/.18BCE7F2B.20BF2E7CB.18/.18BCE7F2B.20BF2E7CB.18/.18BCE8B.22BE8CB.18/.19BCE7B.22BE7CB.19/.19BCE3B4.24B4E3CB.19/.19BCB3.32B3CB.19/.20B.38B.20/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80" },
+	fx_asa2 = { s = 80, p = "f5de9b,0a1440,16307a,3a5ad8,1e4ab8,2a6ae0,7af0ff,ffffff", r = ".80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.10A.58A.10/.11A.56A.11/.11B2.54B2.11/.10BC2B.52BC2B.10/.9BC4B.50BC4B.9/.8BC6B.48BC6B.8/.7BCDC6B.46BC6DCB.7/.5B2CDCEC2EC3B.44BC3EC2ECDCB2.5/.4BC2D2CECECEC3B.42BC3ECECECD2C2B.4/.3BCD3CE2CECE2C3B.40BC3E2CECE2CD3CB.3/.2BCD4CECE2CE2FC3B.38BC3FE2CE2CECD4CB.2/.BCD4CE2CE3CE2FC3B.36BC3FE2CE3CE2CD4CB./BCD5CE2CE3CE3FC3B.34BC3FE3CE3CE2CD5CB/.B5CE3CE3CE3F2C3B.32BC3F2E3CE3CE3CB5./.5BCE3CE4CE3F2C3B.30BC3F2E3CE4CE3CB.5/.4BCE3GCE4CE4F2C3B.28BC3F2E4CE4CGE3CB.4/.4BCE4CE4CHE3F3C3B.26BC3F3E3HCE4CE4CB.4/.3BCHE4CE5CE4F3C3B.24BC3F3E4CE5CE4HCB.3/.3BCE5CE5CE5F3C3B.22BC3F3E5CE5CE5CB.3/.2BCE4BECE5CE5F4C3B.20BC3F4E5CE5CEBE4CB.2/.2BCE2B3ECE5CE6F4C3B.18BC3F4E6CE5CEB3E2CB.2/.BCEB2.2BECE6CEGE4F4C3B.16BC3F4E4GECE6CEB.2B2ECB./.BCB.4BECE3BE2CE6F5CB.18BCF5E6CE2BE3CEB.4BCB./.2B.5BECHEB.BECE7F4B.20BF4E7CEB.BEHCEB.5B.2/.8BCE3B.BE2CE6F4B.20BF4E6CE2B.BE3CB.8/.8BCE2B.3BECE7F3B.20BF3E7CEB.3BE2CB.8/.8BCE2B.4BCE8F2B.20BF2E8CB.4BE2CB.8/.8BCEB.5BECE7FB.22BFE7CEB.5BECB.8/.8BCB.7BCE8B.22BE8CB.7BCB.8/.8BCB.7BCE6B2.24B2E6CB.7BCB.8/.8BCB.8BCE2B3.28B3E2CB.8BCB.8/.9B.9BCB2.34B2CB.9B.9/.20B.38B.20/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80" },
+	fx_asa3 = { s = 80, p = "f5de9b,0a1440,6ac8ff,16307a,3a5ad8,1e4ab8,2a6ae0,7af0ff,ffffff", r = ".80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.10A.58A.10/.11AB.54BA.11/.11BCB2.50B2CB.11/.9B2DBC2B3.44B3C2BDB2.9/.7B2D6C3B3.38B3C3D6B2.7/.6BD2ED3FD3BC3B2.34B2C3BD3FD3ED2B.6/.4B2DE2DFDFDFGD4BC2B3.28B3C2BD4GFDFDFDE2DB2.4/.2B2D2E3DFDFDF3G2D3BC3B2.24B2C3BD3G2F3DFDFDE3D2B2.2/.BD2E4DF2DF2DF3G3D4BC2B.22BC2BD4G3F3DF2DF2DE4D2B./BDE6DF2DF2DF4G5D3BCB.20BCBD3G5F4DF2DF2DE6DB/.B3E3DF2DF4DF4G6D4B.18BD4G6F4DF4DF2DE3B3./.4B2EDF2DF4DF5G8DB.18BDG8F5DF4DF2DEB2.4/.5BDF3DF5DF5G7B.20BG7F5DF5DF3DB.5/.4BEDF3DF5DF2HF3G6B.20BG6F3HF2DF5DF3DEB.4/.4BDF4DF6DF7G4B.20BG4F7DF6DF4DB.4/.4BDF3HDF6DF8G3B.20BG3F8DF6DHF3DB.4/.3BDF5DF5IFDF8GB.22BGF8DFIF5DF5DB.3/.3BDIF4DF7DF9B.22BF9DF7DF4IDB.3/.2BDF4BFDF8DF6B2.24B2F6DF8DFBF4DB.2/.2BDFB4FDF3BF4DF4B2.28B2F4DF4BF3DFB4FDB.2/.BDB2.3BFDF3B4F2DF2B.32BF2DF2B4F3DFB.3B2DB./.2B.5BFDF2B.4B2DB2.34B2DB2.4BF2DFB.5B.2/.8BFDF2B.6B.38B.6BF2DFB.8/.8BFDIB.54BIDFB.8/.8BDF2B.54BF2DB.8/.8BDFB.56BFDB.8/.8BDFB.56BFDB.8/.8BDB.58BDB.8/.8BDB.58BDB.8/.8BDB.58BDB.8/.8BDB.58BDB.8/.9B.60B.9/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80/.80" },
+	fx_tent1 = { s = 32, p = "120630,6a3ad0,c8a8ff,ff7ad0,46229a,8a5ae0,e6dcff,2a145a,0c0620", r = ".32/.32/.20A4.8/.17A3B4A.7/.16AB8A.6/.15AB3C6BA.5/.14AB2C2DB4DCBA.4/.13AB2C2B4E2BC2A.4/.12AB2C2DB2E5DCA.4/.12ABC2B3E3ABEBCA.4/.11AB2CDB2EB2EBE2DCA.4/.10AB2CB3EAB2E3BCA.5/.10ABC2B2E2A2B4CA.6/.9AB2CDB2EA.2ABC2A.7/.9AB2CFB2EA.3A3.8/.9ABCBGBE2A.14/.9ABCDB2EA.15/.9ABCB3EA.15/.9ABCB3EBA.14/.9ABCDB2EBA.14/.9ABCB3E2A.14/.9ABCB4EBA.13/.9ABC2DB2EBA.13/.9AB2CB3EBA.13/.9AB2CB4EA.13/.10ABCBDB2EBA.12/.10ABCB4EBAH.11/.8H2AB2CB3E2AIH3.8/.6H2I2AB2CB4EAI4H2.6/.6H2I2AB2CBDB3AI4H2.6/.8H3AB7AIH3.8/.11HAB5AH2.11" },
+	fx_tent2 = { s = 32, p = "120630,6a3ad0,c8a8ff,ff7ad0,46229a,8a5ae0,e6dcff,2a145a,0c0620", r = ".32/.32/.32/.18A8.6/.17AB8A.5/.16AB3C6BA.4/.15AB2C2DB2DBDCA.4/.15ABC2B7C2A.3/.14AB2CDB2E4BDCA.3/.13AB2CB3E2BAE2BCA.3/.13ABC2DBE2BEB2EDCA.3/.13ABCB3EB2E3BC2A.3/.12AB2CB3EAB2E2BCA.4/.12AB2CDBEBA2BC3A.5/.12ABCBFBEA.2A4.6/.12ABCBGBEA.12/.12ABCDB2EA.12/.12ABCB3EA.12/.12ABCB3EA.12/.12ABCDB2EA.12/.11AB2CB3EBA.11/.11AB2CB3EBA.11/.11AB2CDB2EBA.11/.11AB2CB3EBA.11/.11AB2CB3EBA.11/.11AB2CDB2EBA.11/.11ABC2B3EBA.11/.8H3ABCB4EBAH3.8/.6H2I3ABCBDB2EAI4H2.6/.6H2I3AB6EAI4H2.6/.8H3AB7AIH3.8/.11HAB5AH2.11" },
+	fx_tent3 = { s = 32, p = "120630,6a3ad0,c8a8ff,ff7ad0,46229a,8a5ae0,e6dcff,2a145a,0c0620", r = ".32/.32/.32/.19A7.6/.18AB7A.5/.17AB3C5BA.4/.17ABC2DB2DC2BA.3/.16AB2CB6DCBA.2/.16ABCBDBE4BC2A.2/.15AB2CB2E2B2E2DCA.2/.15ABC2DBEBEABEBCA.2/.15ABCB3EBEBE2DCA.2/.15ABCB3EBE3BCA.3/.15ABCDB2EB4CA.4/.15ABCBFBEABC2A.5/.15ABCBGBEA4.6/.15ABCDB2EA.9/.14AB2CB3EA.9/.14AB2CB3EA.9/.14AB2CDB2EA.9/.14AB2CB3EA.9/.13AB2CB4EA.9/.13AB2CBDB2EA.9/.13AB2CB3EBA.9/.12AB2CB4EBA.9/.12AB2CDB3EA.10/.11AB2CB4E2A.10/.8H3AB2CB4EBAH2.8/.6H2I3ABCBDB2E2AI3H2.6/.6H2I3AB6EBAI3H2.6/.8H3AB6EBAH3.8/.11HAB6AH.11" },
+}
+for key, value in FX_ART do
+	Art.DATA[key] = value
+end
+
 local TENT_DARK, TENT_LIGHT, SUCKER = Color3.fromRGB(58, 26, 128), Color3.fromRGB(150, 100, 235), Color3.fromRGB(255, 122, 208)
-local function tentacle(position, size, seconds, scale)
-	scale = scale or 1
-	local angle = math.random() * math.pi * 2
-	local side = Vector3.new(math.cos(angle), 0, math.sin(angle))
-	local base = position + side * (size * 0.5 + 0.8 * scale)
-	local segments = 8
-	local height = (3.2 + size * 0.6) * scale
-	local parts, suckers = {}, {}
-	for i = 1, segments do
-		local s = i / segments
-		local p = ball((1.05 - s * 0.7) * scale, TENT_DARK:Lerp(TENT_LIGHT, s))
-		p.Transparency = 1
-		parts[i] = p
-		if i % 2 == 0 and i < segments then
-			local q = ball(0.32 * scale, SUCKER)
-			q.Transparency = 1
-			suckers[i] = q
+local TENT_FRAMES = {}
+local function tentFrames()
+	if #TENT_FRAMES == 0 then
+		for i = 1, 3 do
+			TENT_FRAMES[i] = Art.image("fx_tent" .. i)
 		end
 	end
-	local splash = groundDisc(base, 1.2 * scale, seconds + 0.4, Color3.fromRGB(40, 16, 90), 0.4)
-	local _ = splash
-	animate(seconds + 0.4, function(t, k)
-		local grow = math.min(1, t / 0.25)
-		local sink = t > seconds and (t - seconds) / 0.4 or 0
-		local shown = grow * (1 - sink)
-		for i, p in parts do
-			local s = i / segments
-			local visible = s <= shown + 0.001
-			-- sobe e enrola por cima do inimigo
-			local up = height * s * shown
-			local bend = math.sin(s * math.pi) * (size * 0.5 + 0.8 * scale) * 1.1
-			local wiggle = math.sin(t * 7 + i * 0.8) * 0.25 * scale
-			local pos = base + Vector3.new(0, up, 0) - side * (bend * s * 1.6) + Vector3.new(-side.Z, 0, side.X) * wiggle
-			p.CFrame = CFrame.new(pos)
-			p.Transparency = visible and 0 or 1
-			local q = suckers[i]
-			if q then
-				q.CFrame = CFrame.new(pos + side * (p.Size.X * 0.45))
-				q.Transparency = visible and 0 or 1
-			end
+	return TENT_FRAMES
+end
+-- tentaculo em pixel art: sai do buraco no chao embaixo do inimigo, balanca e volta pra baixo da terra
+local function tentacle(position, size, seconds, scale)
+	scale = scale or 1
+	local frames = tentFrames()
+	if not frames[1] then
+		return
+	end
+	local anchor = Instance.new("Part")
+	anchor.Anchored, anchor.CanCollide, anchor.CanQuery, anchor.CanTouch = true, false, false, false
+	anchor.Transparency = 1
+	anchor.Size = Vector3.one * 0.1
+	anchor.Position = position + Vector3.new((math.random() - 0.5) * 0.8, 0, 0)
+	anchor.Parent = workspace.CurrentCamera
+	local studs = (2.4 + (size or 2) * 0.5) * scale
+	local bb = Instance.new("BillboardGui")
+	bb.Adornee = anchor
+	bb.Size = UDim2.fromScale(studs, studs)
+	bb.SizeOffset = Vector2.new(0, 0.42) -- o buraco fica no pe do inimigo e o tentaculo sobe por cima dele
+	bb.AlwaysOnTop = true
+	bb.LightInfluence = 0
+	bb.Parent = anchor
+	local clip = frame(bb, { AnchorPoint = Vector2.new(0, 1), Position = UDim2.fromScale(0, 1), Size = UDim2.fromScale(1, 0), BackgroundTransparency = 1, ClipsDescendants = true })
+	local img = Instance.new("ImageLabel")
+	img.BackgroundTransparency = 1
+	img.ResampleMode = Enum.ResamplerMode.Pixelated
+	img.AnchorPoint = Vector2.new(0, 1)
+	img.Position = UDim2.fromScale(0, 1)
+	img.ImageContent = frames[1]
+	img.Parent = clip
+	local phase = math.random(0, 2)
+	animate(seconds + 0.3, function(t)
+		-- sobe em 0,18s, fica balancando (3 quadros) e afunda em 0,3s no fim
+		local h = math.min(1, t / 0.18)
+		if t > seconds then
+			h = math.max(0.02, 1 - (t - seconds) / 0.3)
 		end
+		h = math.max(h, 0.02)
+		clip.Size = UDim2.fromScale(1, h)
+		img.Size = UDim2.fromScale(1, 1 / h)
+		local f = (math.floor(t / 0.11) + phase) % 4
+		img.ImageContent = frames[f == 3 and 2 or f + 1]
 	end, function()
-		for _, p in parts do
-			p:Destroy()
-		end
-		for _, q in suckers do
-			q:Destroy()
-		end
+		anchor:Destroy()
 	end)
 end
 
+
 local lastBubble = 0
 local function tentaculo(position, radius, seconds)
-	tentacle(position, radius or 2, seconds or 2, 2.2)
+	tentacle(position, radius or 2, seconds or 2, 1.3)
 	if os.clock() - lastBubble > 0.25 then
 		lastBubble = os.clock()
 		sfx(SFX.bubbles, 0.9 + math.random() * 0.2, 0.35)
 	end
 end
 local function tentaculao(position, radius, seconds)
-	tentacle(position, radius or 2, seconds or 3, 3.6)
+	tentacle(position, radius or 2, seconds or 3, 2.2)
 end
 
 -- ABRACO DAS PROFUNDEZAS: o mundo vira fundo do mar e tentaculos gigantes saem do chao
@@ -437,37 +455,58 @@ task.spawn(function()
 end)
 
 ----------------------------------------------------------------
--- VOO do Dragao Celestial (depois do dash): brilho de estrelas em volta do slime
-----------------------------------------------------------------
+-- VOO do Dragao Celestial (depois do dash): asas de dragao em pixel art abrem nas costas e batem rapidinho
+local WING_FRAMES = {}
 local function watchFly(who)
 	who:GetAttributeChangedSignal("Voando"):Connect(function()
 		local untilT = who:GetAttribute("Voando")
-		local _, root = spriteOf(who)
+		local sprite, root = spriteOf(who)
 		if not root or type(untilT) ~= "number" then
 			return
 		end
-		local seconds = math.max(0.2, untilT - workspace:GetServerTimeNow())
-		local bb = Instance.new("BillboardGui")
-		bb.Size = UDim2.fromScale(7, 7)
-		bb.LightInfluence = 0
-		bb.AlwaysOnTop = false
-		bb.Adornee = root
-		bb.Parent = playerGui
-		local dots = {}
-		for i = 1, 10 do
-			dots[i] = frame(bb, { Size = UDim2.fromScale(0.06, 0.06), AnchorPoint = Vector2.new(0.5, 0.5), BackgroundColor3 = i % 2 == 0 and Color3.new(1, 1, 1) or CYAN })
-		end
-		animate(seconds, function(t)
-			for i, d in dots do
-				local a = t * 5 + i * math.pi * 2 / #dots
-				d.Position = UDim2.fromScale(0.5 + math.cos(a) * 0.38, 0.62 + math.sin(a) * 0.14)
-				d.BackgroundTransparency = t > seconds - 0.3 and (t - (seconds - 0.3)) / 0.3 or 0
+		if #WING_FRAMES == 0 then
+			for i = 1, 3 do
+				WING_FRAMES[i] = Art.image("fx_asa" .. i)
 			end
+		end
+		if not WING_FRAMES[1] then
+			return
+		end
+		local old = root:FindFirstChild("SlimeAsas")
+		if old then
+			old:Destroy()
+		end
+		local seconds = math.clamp(untilT - workspace:GetServerTimeNow(), 0.3, 1.5)
+		-- mesmo tamanho de pixel do slime: o desenho das asas tem 80px e o slime 32px
+		local base = sprite and sprite.Size or UDim2.fromScale(5, 5)
+		local bb = Instance.new("BillboardGui")
+		bb.Name = "SlimeAsas"
+		bb.Size = UDim2.new(base.X.Scale * 2.5, base.X.Offset * 2.5, base.Y.Scale * 2.5, base.Y.Offset * 2.5)
+		bb.StudsOffset = sprite and sprite.StudsOffset or Vector3.zero
+		bb.LightInfluence = 0
+		bb.AlwaysOnTop = false -- (o slime fica na frente: ele e AlwaysOnTop)
+		bb.Adornee = root
+		bb.Parent = root
+		local img = Instance.new("ImageLabel")
+		img.BackgroundTransparency = 1
+		img.ResampleMode = Enum.ResamplerMode.Pixelated
+		img.AnchorPoint = Vector2.new(0.5, 0.5)
+		img.Position = UDim2.fromScale(0.5, 0.5)
+		img.Size = UDim2.fromScale(0.2, 0.2)
+		img.ImageContent = WING_FRAMES[2]
+		img.Parent = bb
+		TweenService:Create(img, TweenInfo.new(0.14, Enum.EasingStyle.Back, Enum.EasingDirection.Out), { Size = UDim2.fromScale(1, 1) }):Play()
+		sfx(SFX.fire, 2.4, 0.18, "SfxTiro")
+		animate(seconds, function(t)
+			local f = math.floor(t / 0.07) % 4 -- cima, meio, baixo, meio...
+			img.ImageContent = WING_FRAMES[f == 3 and 2 or f + 1]
+			img.ImageTransparency = t > seconds - 0.2 and (t - (seconds - 0.2)) / 0.2 or 0
 		end, function()
 			bb:Destroy()
 		end)
 	end)
 end
+
 for _, other in Players:GetPlayers() do
 	watchFly(other)
 end
