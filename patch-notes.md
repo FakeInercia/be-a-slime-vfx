@@ -16,6 +16,8 @@
 - **Pausa:** botão novo **RELÍQUIAS E STATUS** abre a tela do TAB com o jogo pausado (com VOLTAR, ótimo pro celular). O botão de pausa e o menu de pausa seguem a cor da setinha escolhida nas Configs (verde, roxo ou azul)
 - **Bug:** Jogar → mapa às vezes voltava pro menu e precisava clicar de novo (o aviso do servidor chegava antes da tela estar pronta)
 - **Bug:** a lápide do coop não aparecia (era criada fora do mapa)
+- **Torre com 300 andares:** 40 bosses novos depois do 100 (Cavaleiro, Arquimago, Rainha e Rei Paladino nas versões do Caos, Eterna, Celestial e Divina). O último, no andar 300, é o **IMPERADOR DA TORRE**. Do 101 em diante os inimigos e bosses ficam mais fortes num ritmo mais suave (sem one-shot), e cada leva traz no máximo 21 inimigos. A tag REI DA TORRE agora é de quem vence o andar 300
+- **Bug do coop na Torre:** às vezes só um jogador jogava e os outros ficavam com 0 de dano, tempo 00:00 e vida 0/100. Agora quem entra junto ou chega depois cai no mesmo andar (sem reiniciar a Torre) e quem estava sem personagem renasce no centro do mapa
 
 ## v1.0.5
 - **Bug do tempo parado no coop:** se um amigo pausava e desistia pelo menu de pausa, o tempo travava pra quem continuava jogando ("O TEMPO NÃO ESTÁ CORRENDO"). Agora só quem está jogando pode pausar a partida
