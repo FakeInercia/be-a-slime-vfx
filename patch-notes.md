@@ -1,5 +1,15 @@
 # Patch notes (Be a slime)
 
+## v1.0.6
+- **Areia Movediça no Deserto** (no lugar do Oásis): de vez em quando aparecem 5 poças de areia girando em pixel art pelo mapa. Dentro delas o slime fica 50% mais lento. Aparecem no minimapa como círculos marrons
+- **Minimapa novo:** cada jogador aparece com um mini do slime que está usando, baús viram bauzinhos em pixel art, lápide do coop vira caveira e o ponto de reviver vira um anel dourado pulsando
+- **Coop:** barra de vida com nome em cima de cada amigo
+- **Celular:** minimapa menor, ranking da partida ao lado do minimapa e botão da ult no meio da esquerda (longe do controle de andar)
+- **Botão de pausa novo:** um slimezinho azul com o sinal de pausa no rosto, respirando
+- Baús 25% menores
+- **Bug:** Jogar → mapa às vezes voltava pro menu e precisava clicar de novo (o aviso do servidor chegava antes da tela estar pronta)
+- **Bug:** a lápide do coop não aparecia (era criada fora do mapa)
+
 ## v1.0.5
 - **Bug do tempo parado no coop:** se um amigo pausava e desistia pelo menu de pausa, o tempo travava pra quem continuava jogando ("O TEMPO NÃO ESTÁ CORRENDO"). Agora só quem está jogando pode pausar a partida
 - Sorte do evento fica na mesma linha do VIP no Summon e não aparece mais durante a partida (só vale pro Summon)
