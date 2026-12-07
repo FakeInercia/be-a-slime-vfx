@@ -5,6 +5,7 @@
 - Sorte do evento fica na mesma linha do VIP no Summon e não aparece mais durante a partida (só vale pro Summon)
 - Novidades mostram os divinos novos só com nome e sombra (sem revelar o kit)
 - **Divinos novos:** tiros com som (diabinho de fogo, sopro azul, jato de tinta borbulhando), asas de dragão em pixel art batendo durante o voo do Dragão Celestial e tentáculos do Kraken redesenhados em pixel art (saem de um buraco no chão, balançam com a ponta enrolada e afundam)
+- **Contorno reforçado no XP:** opção nova nas Configs (aba JOGO) que deixa as estrelinhas de XP com contorno escuro grosso, bem mais fáceis de ver
 
 ## v1.0.4
 - **3 slimes DIVINOS novos**, no padrão de arte dos outros:
