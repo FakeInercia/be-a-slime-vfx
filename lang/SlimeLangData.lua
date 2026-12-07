@@ -1009,6 +1009,7 @@ return {
 {[==[Raios de verdade! Os ataques elétricos agora são raios em zigue-zague piscando]==],[==[Real lightning! Electric attacks are now flashing zigzag bolts]==],[==[¡Rayos de verdad! Los ataques eléctricos ahora son rayos en zigzag parpadeantes]==]},
 {[==[Rajada de Areia]==],[==[Sand Blast]==],[==[Ráfaga de Arena]==]},
 {[==[Ranking]==],[==[Leaderboard]==],[==[Ranking]==]},
+{[==[Ranking Duo, Trio e Squad mostra o nome, o personagem e o slime de todo mundo do time]==],[==[Duo, Trio and Squad rankings show the name, avatar and slime of everyone on the team]==],[==[El ranking Dúo, Trío y Squad muestra el nombre, el personaje y el slime de todo el equipo]==]},
 {[==[Ranking da partida no canto da tela: dano e abates de cada jogador ao vivo]==],[==[Match leaderboard in the corner: each player's damage and kills live]==],[==[Ranking de la partida en la esquina: daño y bajas de cada jugador en vivo]==]},
 {[==[Ranking novo para o COOP: abas DUO, TRIO e SQUAD com o melhor tempo de cada time!]==],[==[New CO-OP leaderboard: DUO, TRIO and SQUAD tabs with each team's best time!]==],[==[¡Nuevo ranking COOP: pestañas DUO, TRÍO y SQUAD con el mejor tiempo de cada equipo!]==]},
 {[==[Ranking novo: por mapa, soma dos mapas, por slime e da Torre]==],[==[New leaderboard: per map, sum of maps, per slime and the Tower]==],[==[Ranking nuevo: por mapa, suma de mapas, por slime y de la Torre]==]},
