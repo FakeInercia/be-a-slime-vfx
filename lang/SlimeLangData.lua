@@ -28,6 +28,7 @@ return {
 {[==[+15% de alcance dos tiros]==],[==[+15% shot range]==],[==[+15% de alcance de disparo]==]},
 {[==[+15% de velocidade de tiro]==],[==[+15% fire rate]==],[==[+15% de cadencia de disparo]==]},
 {[==[+15% de velocidade e dash recarrega mais rápido]==],[==[+15% speed and faster dash cooldown]==],[==[+15% de velocidad y el dash se recarga más rápido]==]},
+{[==[+1s de invencibilidade depois de escolher carta ou abrir baú, com escudo dourado]==],[==[+1s of invincibility after picking a card or opening a chest, with a golden shield]==],[==[+1s de invencibilidad después de elegir carta o abrir cofre, con escudo dorado]==]},
 {[==[+2 portais: Luz (sempre crítico) e Rosa (marca os inimigos)]==],[==[+2 portals: Light (always crits) and Pink (marks enemies)]==],[==[+2 portales: Luz (siempre crítico) y Rosa (marca a los enemigos)]==]},
 {[==[+20% de dano]==],[==[+20% damage]==],[==[+20% de daño]==]},
 {[==[+20% de vida máxima]==],[==[+20% max health]==],[==[+20% de vida máxima]==]},
