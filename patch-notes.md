@@ -20,6 +20,7 @@
 - **Bug do coop na Torre:** às vezes só um jogador jogava e os outros ficavam com 0 de dano, tempo 00:00 e vida 0/100. Agora quem entra junto ou chega depois cai no mesmo andar (sem reiniciar a Torre) e quem estava sem personagem renasce no centro do mapa
 - **Bug:** na Coleção, descrição grande da ult passava por cima da carta divina. Os textos subiram e encolhem um pouco quando são longos
 - **Bug do ranking:** o recorde de partida coop entrava no ranking geral (solo) quando o jogador voltava ao jogo. Agora o perfil guarda o melhor tempo sozinho separado, e só ele vai pro geral
+- O aviso "VOCÊ ESTÁ ATRASADO!" some sozinho depois de 10 segundos
 
 ## v1.0.5
 - **Bug do tempo parado no coop:** se um amigo pausava e desistia pelo menu de pausa, o tempo travava pra quem continuava jogando ("O TEMPO NÃO ESTÁ CORRENDO"). Agora só quem está jogando pode pausar a partida
