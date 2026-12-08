@@ -21,6 +21,8 @@
 - **Bug:** na Coleção, descrição grande da ult passava por cima da carta divina. Os textos subiram e encolhem um pouco quando são longos
 - **Bug do ranking:** o recorde de partida coop entrava no ranking geral (solo) quando o jogador voltava ao jogo. Agora o perfil guarda o melhor tempo sozinho separado, e só ele vai pro geral
 - O aviso "VOCÊ ESTÁ ATRASADO!" some sozinho depois de 10 segundos
+- **Relíquias Lendárias, Míticas e Prismáticas:** só dá pra ter 1 de cada (Épicas e abaixo continuam até 3)
+- **Torre:** baú só no fim dos andares pares (1 a cada 2 andares). Inimigos, bosses, Ladrão Dourado e relíquias não soltam mais baú na Torre
 
 ## v1.0.5
 - **Bug do tempo parado no coop:** se um amigo pausava e desistia pelo menu de pausa, o tempo travava pra quem continuava jogando ("O TEMPO NÃO ESTÁ CORRENDO"). Agora só quem está jogando pode pausar a partida
