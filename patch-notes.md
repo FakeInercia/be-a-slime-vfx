@@ -1,5 +1,9 @@
 # Patch notes (Be a slime)
 
+## v1.1.1
+- **Tutorial do primeiro acesso:** quem entra pela primeira vez é guiado com uma seta e um balão: faz o primeiro SUMMON e depois equipa o slime novo na Coleção (dá pra pular). Quem já jogava não vê
+- **Slime Morte redesenhado:** capuz rasgado, rosto de caveira com olhos roxos brilhando, foice gigante por cima e almas flutuando
+
 ## v1.1.0 (UPDATE 1)
 - **Evolução no nível 20:** aparecem 3 cartas rosas exclusivas do seu slime; escolha 1 e ela muda a mecânica dele durante a partida. Todos os 36 slimes têm as 3
 - **Maestria:** a antiga carta divina vira efeito permanente quando o slime chega a 5 estrelas (não sai mais nas cartas de nível). Estrelas redesenhadas, cintilando com 5★. Fichário: aba MAESTRIAS. Ímã: Maestria agora é +500% de alcance de coleta
