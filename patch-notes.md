@@ -1,5 +1,20 @@
 # Patch notes (Be a slime)
 
+## v1.1.0 (UPDATE 1)
+- **Evolução no nível 20:** aparecem 3 cartas rosas exclusivas do seu slime; escolha 1 e ela muda a mecânica dele durante a partida. Todos os 36 slimes têm as 3
+- **Maestria:** a antiga carta divina vira efeito permanente quando o slime chega a 5 estrelas (não sai mais nas cartas de nível). Estrelas redesenhadas, cintilando com 5★. Fichário: aba MAESTRIAS. Ímã: Maestria agora é +500% de alcance de coleta
+- **Cartas de nível:** do Épico pra cima podem vir FIXAS (valor tradicional, ex.: +80 de vida) ou PERCENTUAIS (multiplicam o total atual, ex.: +24% da vida atual)
+- **Dano elemental:** cada slime tem uma categoria (Físico, Combustão, Aquático, Eletrizante, Imaginário, Quântico) e a carta "Essência" da sua categoria
+- **Cartas especiais:** Lendárias de crítico (Olho Crítico, Golpe Brutal, Instinto Assassino) e Míticas que mudam o jogo (+1 projétil, tiro pra trás, Dash Duplo com 2 cargas, Rajada Dupla, +2 quiques, +2 perfuração)
+- **Vida:** base 200 (era 100), +3 por nível, carta de vida em pontos e 0,2s sem levar outro golpe depois de apanhar
+- **Tamanho:** a carta Gosma Gorda também aumenta ults, explosões e relíquias de área
+- **Elementais refeitos:** Terra atira torres de pedra que atordoam (ult 2x maior), Fogo com anel de fogo até a borda da tela, Gelo que acelera você e deixa inimigos lentos, Bolha com ult lançada que captura no caminho, Água com ult de pouco dano e muito controle, furacão do Vento em pixel art, nuvem tóxica de verdade e acúmulos de veneno em cima dos inimigos, garras de Sangue, serras do Metal girando de verdade, jato do Buraco Negro novo
+- **Divinos:** dashes novos (Glitch teleporta bugado, Invocador troca de lugar com a invocação, Arcanjo voa com asas de anjo, Rei Demônio deixa marcas demoníacas que queimam, Kraken é empurrado por um tentáculo). Dragão Celestial: baforada de fogo azul girando 360°. Rei Demônio: Despertar dura 10s e diabinhos redesenhados. Arcanjo: ressuscita 2x, +25% de dano a cada uma e fica corrompido
+- **Raridade SECRETO** (quase preta com lampejos vermelhos) e o **Slime Morte**: marca da morte (3 marcas = execução), Coleção de Foices (segura pra juntar, solta pra lançar), ult Dança da Morte cinematográfica com almas ceifadas
+- **Summon:** chances novas (Comum 50%, Incomum 30%, Raro 14%, Épico 4,5%, Lendário 1,2%, Mítico 0,25%, Prismático 0,04%, Divino 0,01%, Secreto 0,000005%; Diamante: Raro 65%, Épico 25%, Lendário 8%, Mítico 1,5%, Prismático 0,4%, Divino 0,05%, Secreto 0,0005%). Na roleta, slime que você não tem aparece só como sombra com "???"
+- **Moedas:** abate vale 1 moeda a cada 40, minuto do infinito 2,5x, teto de 166 por minuto (5.000 em 30 min)
+- **Torre:** cada boss bate mais forte, como o PERIGO do infinito (1x, 2x, 3x...); o HUD mostra "BOSS Nx"
+
 ## v1.0.6
 - **Areia Movediça no Deserto** (no lugar do Oásis): de vez em quando aparecem 5 poças de areia girando em pixel art pelo mapa. Dentro delas o slime fica 50% mais lento. Aparecem no minimapa como círculos marrons
 - **Minimapa novo:** cada jogador aparece com um mini do slime que está usando, baús viram bauzinhos em pixel art, lápide do coop vira caveira e o ponto de reviver vira um anel dourado pulsando
