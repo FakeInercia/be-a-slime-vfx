@@ -1,5 +1,12 @@
 # Patch notes (Be a slime)
 
+## v1.1.2
+- **Foices da Morte:** desenho novo (lâmina curva grande e cabo longo com faixas roxas), bem maiores e girando no ar; as que orbitam também cresceram
+- **Moedas:** teto removido; rende metade do que rendia antes da 1.1.0 (2,5 por minuto, 1 a cada 20 abates, infinito 4,5x)
+- **Coop:** no fim da partida todo mundo do time fica com as moedas e diamantes de quem ganhou mais
+- **Coop:** escolhendo carta o slime continua andando (sem atirar nem dar dash)
+- **Aviso grande da UPDATE 1** ao entrar: Maestria, Evolução e Cartas Novas em cartões grandes com X pra fechar (aparece uma vez)
+
 ## v1.1.1
 - **Tutorial do primeiro acesso:** quem entra pela primeira vez é guiado com uma seta e um balão: faz o primeiro SUMMON e depois equipa o slime novo na Coleção (dá pra pular). Quem já jogava não vê
 - **Slime Morte redesenhado:** capuz rasgado, rosto de caveira com olhos roxos brilhando, foice gigante por cima e almas flutuando
