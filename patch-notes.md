@@ -1,5 +1,15 @@
 # Patch notes (Be a slime)
 
+## v1.1.5
+- **Água (Maré Tóxica):** slime, tiros e habilidades ficam verdes de veneno
+- **Terra (Indiana Jones):** bola maior, dura 2,5s, deixa invencível e causa dano por onde passa (mesmo inimigo a cada 0,5s)
+- **Areia:** zona da evolução ganha cactos em pixel art
+- **Vento (Vento Obediente):** a lâmina volta de verdade
+- **Lava:** dano que cresce com o tempo escala metade (0,5 → 0,25 por tick)
+- **Estelar (Constelação Viva):** a cada 15 acertos (era 5)
+- **Supernova:** forma de estrela +2s invencível, explosão final ainda na forma; explosões das evoluções usam os pulsos
+- **Kraken (Rei dos Sete Mares):** tentáculo gigante nunca disparava (timer começava sempre 10s no futuro); consertado
+
 ## v1.1.4
 - **Suporte a controle (console):** R1/X dash, Y/L1 ult, segurar R2 foices (Morte) e orbe (Vazio), segurar L2 relíquias e status, SELECT/START pausa. Nos menus o D-pad escolhe e A aperta (sempre tem um botão selecionado). Legenda dos botões no canto durante a partida
 - **Códigos UPDATE1 e XEREX:** 2.000 moedas e 1.500 diamantes cada (só pra quem está na comunidade)
