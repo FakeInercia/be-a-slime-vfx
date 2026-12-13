@@ -1,5 +1,13 @@
 # Patch notes (Be a slime)
 
+## v1.1.4
+- **Suporte a controle (console):** R1/X dash, Y/L1 ult, segurar R2 foices (Morte) e orbe (Vazio), segurar L2 relíquias e status, SELECT/START pausa. Nos menus o D-pad escolhe e A aperta (sempre tem um botão selecionado). Legenda dos botões no canto durante a partida
+- **Códigos UPDATE1 e XEREX:** 2.000 moedas e 1.500 diamantes cada (só pra quem está na comunidade)
+- Relíquia **Anel de Tiros** removida (forte demais)
+- Com o **bônus de sorte** ativo, slime repetido no Summon devolve 75% menos moedas
+- **Vikings e Campeões dourados** não ganham mais vida extra na evolução dos inimigos
+- Asas do Arcanjo menores, sem cortar nas pontas
+
 ## v1.1.3
 - **Bug grave:** o servidor e a tela de cartas estavam na versão de antes da UPDATE 1 no jogo publicado (as edições ficaram presas como rascunho no Team Create). Refeito: evolução no nível 20, vida (base 200, +3 por nível, carta em pontos), cartas FIXAS/PERCENTUAIS, cartas especiais Lendárias/Míticas, Essência com o nome do elemento, Dash Duplo, Maestria, Arcanjo com 2 ressurreições e corrompido, Morte segurando/soltando foices, chances do Secreto, perigo dos bosses da Torre, moedas e coop iguais pelo melhor, andar escolhendo carta no coop
 - **Cartas de evolução** rosas e chamativas: clarão rosa, raios girando atrás, brilho pulsando e o desenho do próprio slime na carta
