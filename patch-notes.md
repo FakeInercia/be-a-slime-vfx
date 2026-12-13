@@ -1,5 +1,11 @@
 # Patch notes (Be a slime)
 
+## v1.1.3
+- **Bug grave:** o servidor e a tela de cartas estavam na versão de antes da UPDATE 1 no jogo publicado (as edições ficaram presas como rascunho no Team Create). Refeito: evolução no nível 20, vida (base 200, +3 por nível, carta em pontos), cartas FIXAS/PERCENTUAIS, cartas especiais Lendárias/Míticas, Essência com o nome do elemento, Dash Duplo, Maestria, Arcanjo com 2 ressurreições e corrompido, Morte segurando/soltando foices, chances do Secreto, perigo dos bosses da Torre, moedas e coop iguais pelo melhor, andar escolhendo carta no coop
+- **Cartas de evolução** rosas e chamativas: clarão rosa, raios girando atrás, brilho pulsando e o desenho do próprio slime na carta
+- **Menu de teste:** EVOLUÇÃO (abrir tela) e EVOLUÇÃO 1/2/3 pra pegar direto
+- **Visuais:** bolhinhas furta-cor no acerto da Bolha, garras do Sangue em pixel art, Fortaleza do Metal virou escudo de placas de aço girando, asas novas do Arcanjo, foices da Morte girando no ar, marcas de caveira em cima dos inimigos e rastro sombrio da Morte
+
 ## v1.1.2
 - **Foices da Morte:** desenho novo (lâmina curva grande e cabo longo com faixas roxas), bem maiores e girando no ar; as que orbitam também cresceram
 - **Moedas:** teto removido; rende metade do que rendia antes da 1.1.0 (2,5 por minuto, 1 a cada 20 abates, infinito 4,5x)
