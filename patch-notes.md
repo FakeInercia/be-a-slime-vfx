@@ -3,7 +3,7 @@
 ## v1.1.5
 - **Câmera:** opção nova MUITO LONGE (2x a LONGE)
 - **Água (Maré Tóxica):** slime, tiros e habilidades ficam verdes de veneno
-- **Terra (Indiana Jones):** bola maior, dura 2,5s, deixa invencível e causa dano por onde passa (mesmo inimigo a cada 0,5s)
+- **Terra (Indiana Jones):** o slime some dentro de uma bola maior por 2,5s: invencível, 100% mais rápido e causando dano por onde passa (mesmo inimigo a cada 0,5s)
 - **Areia:** zona da evolução ganha cactos em pixel art
 - **Vento (Vento Obediente):** a lâmina volta de verdade
 - **Lava:** dano que cresce com o tempo escala metade (0,5 → 0,25 por tick)
