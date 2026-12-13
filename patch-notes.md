@@ -1,6 +1,7 @@
 # Patch notes (Be a slime)
 
 ## v1.1.5
+- **Câmera:** opção nova MUITO LONGE (2x a LONGE)
 - **Água (Maré Tóxica):** slime, tiros e habilidades ficam verdes de veneno
 - **Terra (Indiana Jones):** bola maior, dura 2,5s, deixa invencível e causa dano por onde passa (mesmo inimigo a cada 0,5s)
 - **Areia:** zona da evolução ganha cactos em pixel art
