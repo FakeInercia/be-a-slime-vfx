@@ -1,5 +1,25 @@
 # Patch notes (Be a slime)
 
+## v1.2.0
+- **[NOVO] Slime Espelho (Prismático):** espelhos espalhados pela tela (10 base, 20 Maestria, 40 evo) refletem raios de luz infinitos; ult dobra os espelhos
+- **[NOVO] Slime Engenheiro (Divino):** torretas automáticas a cada 5s (vida própria, limite 4) e MECHA na ult (metralhadora, mísseis em área, pisada); escudo de 3s ao nascer
+- **[NOVO] Slime Alien (Mítico):** abduz 3 inimigos (6 Maestria) com discos voadores; ult Laboratório transforma o inimigo mais forte (não boss) num mutante aliado 400% maior e 300% mais forte; vários mutantes ao mesmo tempo
+- **[NOVO] Slime Rei Mago (SECRETO, escondido nas notas):** roleta de 22 grimórios por raridade a cada 1:30 (1 min com evo); TROCAR ou MANTER (+1 nível; sem escolher em 15s = manter); Dupla Leitura usa os 2 tiros e as 2 ults juntos
+- **Aliados (mecha, torretas, mutante):** puxam agro (20% / 5% / 10%); botão direito manda lutarem num ponto
+- **[NOVO] Talentos:** 5 linhas x 5 talentos, liberadas pelo nível da conta (1/5/10/20/30), preços 2.500 a 125.000, 2 ativos por linha
+- **[NOVO] Nível da conta:** 1 XP por segundo jogado (TempoTotal), até nível 50
+- **[NOVO] Missões diárias:** Fácil 1.500 moedas, Normal 4.000 + 150 💎, Difícil 5.000 + 750 💎; trocam meia-noite (Brasília)
+- **[NOVO] Ranking SEMANAL do Natal:** aba principal da tela inicial; zera segunda 00:00; 1º lugar ganha 10.000 💎
+- **[NOVO] Coop:** lista de salas abertas, salas privadas só com código, dono troca aberta/privada
+- **[NOVO] Tela de carregamento** ao ir pro mapa e ao voltar; VOLTAR AO MENU leva pro servidor principal
+- **Medição (AnalyticsService):** funil de onboarding, funil de partida/torre, fim de partida e economia
+- **Tela inicial:** atalhos Missões, Talentos, Relíquias+Inimigos, Config, Loja; Créditos pequeno no canto; Como Jogar removido
+- **Bosses:** dobro de área e alcance em todas as skills, +50% dano, castam 2,25x mais rápido; imunes a efeitos por 3s depois de 3s sob efeito; Torre a cada 10 andares +200% vida
+- **Modo normal:** 1º boss -25% vida, inimigos -10% vida
+- **XP:** estrelas se juntam e crescem; +50% a cada 5 min; dobro do nível 20+; XP máx 150 estrelas
+- **Modo leve:** sem números de dano, partículas de morte, sombras e brilhos
+- **Correções:** tela de slimes quebrava sem ícone do Rei Mago (equipar/summon), sprite do mutante duplicado, vazamento de etiquetas (lag), Vazio cresce 60% menos, Sangue garras menores, Invocador crita, estrangeiros usam ataque próprio, Sanguessuga 1-3% com recarga 1,5s
+
 ## v1.1.5
 - **Câmera:** opção nova MUITO LONGE (2x a LONGE)
 - **Água (Maré Tóxica):** slime, tiros e habilidades ficam verdes de veneno
