@@ -1,6 +1,7 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **Traduções (inglês e espanhol):** modo nerd sai no idioma do jogador; status do TAB, animações de summon, recompensas diárias, Hacker do Glitch, legenda do controle, títulos, conquistas, relíquias, nomes de maestrias/ults e avisos do servidor que faltavam; categoria de dano e nome da maestria na Coleção agora traduzem
 - **[NOVO] Modo nerd** (Configs > JOGO): números exatos na Coleção (dano por acerto, área, projéteis, poder/raio/duração/recarga da ult, bônus fixos do passivo, maestria), nas cartas de nível e evolução (antes → depois com os seus status; raridade = base × multiplicador) e nas relíquias (efeito por cópia e como empilha)
 - **Status do TAB:** lista com rolagem (não vaza mais do painel), atualiza a cada 1s (Hacker, Aurora, Fúria mudavam sem aparecer), DANO TOTAL com o Multiplicador elemental, tiro a cada X segundos real e status extras quando você tem (rajada dupla, quiques, dano em boss, roubo de vida, cargas de dash...)
 - **[NOVO] Animações de summon:** Engenheiro (planta azul com engrenagens e barra de montagem), Rei Mago (círculo mágico e grimório que solta luz) e Morte (sino, caveira com olhos vermelhos e corte de foice)
