@@ -1,6 +1,7 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[NOVO] Animações de summon:** Engenheiro (planta azul com engrenagens e barra de montagem), Rei Mago (círculo mágico e grimório que solta luz) e Morte (sino, caveira com olhos vermelhos e corte de foice)
 - **[NOVO] SHINY:** todo slime do Summon tem 1% de chance de vir shiny: paleta nova, estrelinhas douradas, estrelas azuis na coleção e +20% de dano com a skin. Alterna normal/shiny na tela de slimes. Tiros, ults, dashes, poças, explosões, construções e faíscas seguem a paleta shiny (clarões de tela continuam normais); aliados do Invocador usam a skin shiny do próprio elemento
 - **[NOVO] Summon x500** nos banners de moedas e de diamante, com resumo agrupado (cópias, novos, shiny, moedas devolvidas)
 - **[NOVO] Reconectar:** caiu no meio da partida → 3 min com botão VOLTAR PRA PARTIDA; volta pro mesmo servidor com nível, cartas, relíquias, evolução e tempo (servidor fechado: abre um novo e restaura)
