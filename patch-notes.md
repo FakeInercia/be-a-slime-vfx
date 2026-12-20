@@ -1,6 +1,8 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[NOVO] Modo nerd** (Configs > JOGO): números exatos na Coleção (dano por acerto, área, projéteis, poder/raio/duração/recarga da ult, bônus fixos do passivo, maestria), nas cartas de nível e evolução (antes → depois com os seus status; raridade = base × multiplicador) e nas relíquias (efeito por cópia e como empilha)
+- **Status do TAB:** lista com rolagem (não vaza mais do painel), atualiza a cada 1s (Hacker, Aurora, Fúria mudavam sem aparecer), DANO TOTAL com o Multiplicador elemental, tiro a cada X segundos real e status extras quando você tem (rajada dupla, quiques, dano em boss, roubo de vida, cargas de dash...)
 - **[NOVO] Animações de summon:** Engenheiro (planta azul com engrenagens e barra de montagem), Rei Mago (círculo mágico e grimório que solta luz) e Morte (sino, caveira com olhos vermelhos e corte de foice)
 - **[NOVO] SHINY:** todo slime do Summon tem 1% de chance de vir shiny: paleta nova, estrelinhas douradas, estrelas azuis na coleção e +20% de dano com a skin. Alterna normal/shiny na tela de slimes. Tiros, ults, dashes, poças, explosões, construções e faíscas seguem a paleta shiny (clarões de tela continuam normais); aliados do Invocador usam a skin shiny do próprio elemento
 - **[NOVO] Summon x500** nos banners de moedas e de diamante, com resumo agrupado (cópias, novos, shiny, moedas devolvidas)
