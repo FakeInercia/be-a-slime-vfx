@@ -1,5 +1,19 @@
 # Patch notes (Be a slime)
 
+## v1.3.0
+- **[NOVO] SHINY:** todo slime do Summon tem 1% de chance de vir shiny: paleta nova, estrelinhas douradas, estrelas azuis na coleção e +20% de dano com a skin. Alterna normal/shiny na tela de slimes. Tiros, ults, dashes, poças, explosões, construções e faíscas seguem a paleta shiny (clarões de tela continuam normais); aliados do Invocador usam a skin shiny do próprio elemento
+- **[NOVO] Summon x500** nos banners de moedas e de diamante, com resumo agrupado (cópias, novos, shiny, moedas devolvidas)
+- **[NOVO] Reconectar:** caiu no meio da partida → 3 min com botão VOLTAR PRA PARTIDA; volta pro mesmo servidor com nível, cartas, relíquias, evolução e tempo (servidor fechado: abre um novo e restaura)
+- **[NOVO] TORRE INFINITA:** sem último andar; depois do 300 bosses voltam mais fortes (II, III...); baú a cada 3 andares; a cada 20 andares bosses +5% de velocidade (até +100%); bosses -25% vida e +20% dano
+- **[NOVO] Ranking semanal da Torre:** top 3 ganha 30.000 / 15.000 / 5.000 💎; 1º vira REI DA TORRE. Ranking da Torre zerado (nova temporada). Semanal do Natal: 12.000 / 10.000 / 5.000 💎
+- **[NOVO] Títulos** no perfil (aparecem no chat e nos rankings) e perfil de outros jogadores pelo ranking
+- **[NOVO] Slime Glitch — passiva Hacker:** a cada 2 min sorteia dano 0-100%, velocidade de tiro 0-100%, tamanho do tiro 0-100% e +0 a 2 tiros, com tela de servidor no canto (sai o +25% fixo)
+- **[NOVO] Cartas:** Gosma Corrosiva (dano ao longo do tempo), Gosma Duradoura (máx. +50%), Gosma Disparada; Gosma Densa só fixa e Essência virou Multiplicador; Corpo Gelatinoso -30%
+- **Balanceamento (teste de força aos 14 min):** mais raros mais fortes (Tempestade, Metal, Fantasma, Vazio, Gravidade, Estelar, Alien, Buraco Negro, Supernova, Tempo, Multiverso, Glitch, Kraken, Engenheiro, Rei Mago, Morte); Bolha e Lava mais fracas (Núcleo Derretido cresce 20% do que crescia, até 3x; Maestria da Bolha solta 1 mini bolha; Cadeia de Bolhas 12%)
+- **Slimes:** Raio (Velocidade da Luz) vira TP de raio 60% mais longo; Lava com tiro explosivo; Kraken com ult na tela toda; Morte junta ~3 foices/s e lança sozinha a cada 1s (explosão no boss até 25x o dano); Veneno sem limite de acúmulos; Dragão Celestial com ult nova (linha grossa de fogo, visual em pixel art); Arcanjo com asas refeitas; Metal com serras que aceleram com velocidade de tiro; Filhote de Slime usa 25% da velocidade de tiro
+- **Bosses:** estilos próprios (Arquimago bullet hell, Rainha cortes rápidos, Rei Paladino faixas gigantes), animação antes de cada ataque, Mago (1º boss) 25% mais lento
+- **Correções:** Chuva de Estrelas do Rei Mago não pisca mais a tela; Lâminas Ricocheteantes limitadas (chuva de engrenagens perto do boss)
+
 ## v1.2.0
 - **[NOVO] Slime Espelho (Prismático):** espelhos espalhados pela tela (10 base, 20 Maestria, 40 evo) refletem raios de luz infinitos; ult dobra os espelhos
 - **[NOVO] Slime Engenheiro (Divino):** torretas automáticas a cada 5s (vida própria, limite 4) e MECHA na ult (metralhadora, mísseis em área, pisada); escudo de 3s ao nascer
