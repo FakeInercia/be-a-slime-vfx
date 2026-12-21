@@ -1,6 +1,14 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **UPDATE 2 — janela de novidades nova** ("UPDATE 2 CHEGOU!"): Slimes Novos (Música, Golem, Doce, Abelha), Nova Ordem dos bosses e Status Novos. Os divinos ficam de fora das novidades (escondidos também das notas do jogo e da descrição)
+- **[NOVO] Códigos UPDATE2! e ELCODE:** 2.000 diamantes cada
+- **[NOVO] Nova ordem dos bosses (partida normal):** Rainha das Lâminas aos 5 min, Rei Paladino aos 10 e Arquimago do Vazio como boss final aos 15 (vida/dano seguem o horário; a Torre continua igual). Novos tipos internos nboss5 / nboss10 / nfinal
+- **Ults que duram pegam quem nasce durante elas:** Congelar, Tempestade de Areia, Parar o Tempo, Eclipse, Esmagamento, Kraken, Floresta (raízes prendem quem entra na área), Lua de Sangue, Terremoto, Crash, Dança da Morte e Corte Celestial (sistema E.linger / E.onSpawn)
+- **Corte Celestial (Samurai):** ult refeita como cena de tela cheia (fio de luz, lâmina, céu abrindo em V, clarão rosa)
+- **[NOVO] Animações de summon:** Lua, Sol, Hidra e Samurai Cibernético
+- **Coleção:** grade rola (arrastar no celular) e fica em ordem de raridade
+- **Celular:** missões da partida ao lado da ult, sem sair da tela
 - **[NOVO] 4 DIVINOS:** Slime Lua (fases da lua 25%→100% a cada 30s com +25% de dano por fase; tiro Raio Lunar que atravessa tudo; ult Lua de Sangue: inimigos se atacam por 5s e depois Lua Cheia forçada por 10s), Slime Sol (aura de fogo com Insolação, mais dano perto do centro; ult Sol Cruel: um sol desce em você por 10s), Slime Hidra (1 cabeça +1 por boss morto, até 3: fogo, veneno e gelo, com desenho de 1, 2 e 3 cabeças; ult Fúria da Hidra) e Slime Samurai Cibernético (primeiro divino corpo a corpo, Overclock por energia, corte com rastro de luz na tela; ult Corte do Horizonte: nuvens, tempo para, um corte abre o céu azul). Cada um com shiny, 3 evoluções e Maestria
 - **[NOVO] Slime Música (Mítico):** tiros tocam Dó Ré Mi Fá Sol Lá Si (cada nota com som e cor; Lá 3x, Si 5x); ult Sinfonia com 7 ondas na tela toda; evoluções Acorde, Bis e Eco; Maestria Afinação Perfeita; shiny disco de ouro
 - **[NOVO] Slime Golem (Mítico):** pedregulho lento que explode em área, camadas de pedra que reduzem dano; ult Despertar do Colosso (soco em área gigante a cada 3s por 15s, dano escala com armadura, vida e ataque)
