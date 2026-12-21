@@ -1,6 +1,15 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[NOVO] 4 DIVINOS:** Slime Lua (fases da lua 25%→100% a cada 30s com +25% de dano por fase; tiro Raio Lunar que atravessa tudo; ult Lua de Sangue: inimigos se atacam por 5s e depois Lua Cheia forçada por 10s), Slime Sol (aura de fogo com Insolação, mais dano perto do centro; ult Sol Cruel: um sol desce em você por 10s), Slime Hidra (1 cabeça +1 por boss morto, até 3: fogo, veneno e gelo, com desenho de 1, 2 e 3 cabeças; ult Fúria da Hidra) e Slime Samurai Cibernético (primeiro divino corpo a corpo, Overclock por energia, corte com rastro de luz na tela; ult Corte do Horizonte: nuvens, tempo para, um corte abre o céu azul). Cada um com shiny, 3 evoluções e Maestria
+- **[NOVO] Slime Música (Mítico):** tiros tocam Dó Ré Mi Fá Sol Lá Si (cada nota com som e cor; Lá 3x, Si 5x); ult Sinfonia com 7 ondas na tela toda; evoluções Acorde, Bis e Eco; Maestria Afinação Perfeita; shiny disco de ouro
+- **[NOVO] Slime Golem (Mítico):** pedregulho lento que explode em área, camadas de pedra que reduzem dano; ult Despertar do Colosso (soco em área gigante a cada 3s por 15s, dano escala com armadura, vida e ataque)
+- **[NOVO] Slime Doce (Lendário):** balas de goma que quicam e deixam lento, inimigos soltam doces com buffs; ult Casa de Doces
+- **[NOVO] Slime Abelha (Incomum):** ferrões teleguiados com veneno; ult Colmeia com abelhas
+- **Raridade Prismático removida dos slimes:** os prismáticos viraram Míticos e a chance de Mítico ficou a antiga chance de Prismático
+- **Queimadura agora acumula como veneno** (até 50 acúmulos); limite de veneno 10 → 50
+- **[NOVO] Status Insolação** (ícone de sol): dobro de dano de fogo
+- **Status:** inimigos mostram todos os status juntos; o boss mostra os dele na barra de vida grande
 - **Traduções (inglês e espanhol):** modo nerd sai no idioma do jogador; status do TAB, animações de summon, recompensas diárias, Hacker do Glitch, legenda do controle, títulos, conquistas, relíquias, nomes de maestrias/ults e avisos do servidor que faltavam; categoria de dano e nome da maestria na Coleção agora traduzem
 - **[NOVO] Modo nerd** (Configs > JOGO): números exatos na Coleção (dano por acerto, área, projéteis, poder/raio/duração/recarga da ult, bônus fixos do passivo, maestria), nas cartas de nível e evolução (antes → depois com os seus status; raridade = base × multiplicador) e nas relíquias (efeito por cópia e como empilha)
 - **Status do TAB:** lista com rolagem (não vaza mais do painel), atualiza a cada 1s (Hacker, Aurora, Fúria mudavam sem aparecer), DANO TOTAL com o Multiplicador elemental, tiro a cada X segundos real e status extras quando você tem (rajada dupla, quiques, dano em boss, roubo de vida, cargas de dash...)
