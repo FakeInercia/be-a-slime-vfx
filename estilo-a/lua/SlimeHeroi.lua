@@ -428,7 +428,7 @@ return function(T)
 			local dir = far.Magnitude > 170 and -far.Unit or polar(math.random() < 0.5 and math.random() * 0.5 or PI - math.random() * 0.5)
 			local start = root.Position + dir * 64
 			u.part.Position = Vector3.new(start.X, T.groundY(root, u.part), start.Z)
-			ctx().graceAll(9.5)
+			ctx().graceAll(8.4)
 			fx("entrada", u.part)
 			T.sfx("bell", 0.6, 0.9)
 			local kneeling = true

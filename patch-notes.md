@@ -1,6 +1,9 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[NOVO] BOSS O HERÓI LENDÁRIO (30 min do infinito, volta a cada 30 min mais forte):** 4,32 milhões de vida (100x o 3º boss), golpes comuns 300 e fortes 900 de dano, 3 fases com arte e moveset próprios (Herói, Escolhido, Corrompido), cena de entrada, trocas de fase em 66% e 33% que não dá pra pular, Carregar Save (+15% de vida, uma vez) e 5 baús na derrota. Imune a congelar e lentidão. Scripts: SlimeHeroi (servidor) e Slimeheroi (cliente)
+- **Cartas de nível esperam as cenas do Herói** acabarem para abrir
+- **Painel TESTE:** botões "HERÓI (30 min)" e "HERÓI: próxima fase"
 - **[REMAKE] Todos os inimigos e bosses no estilo "heróis sombrios":** 19 tipos de inimigo comum (com os 6 de Deserto e Natal), 11 deles com 3 evoluções, todos com animação de andar
 - **[NOVO] Animação própria para cada golpe dos bosses:** Rei (martelo, escudo no chão, escudo-torre, investida), Rainha (leque, investida, giro/tornado), Arquimago (conjurar, rajada, giro, teleporte), Cavaleiro de Metal (golpe, investida, conjurar, giro e tombo)
 - **[REMAKE] Arquimago só se move por teleporte** e cada forma dos bosses (fase 2 e infinito) tem cores e enfeites próprios

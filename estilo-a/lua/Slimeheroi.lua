@@ -1,3 +1,4 @@
+-- copia parcial: a versao final esta no Studio (StarterPlayerScripts.Slimeheroi)
 --[[
 	O HEROI LENDARIO (lado do cliente): cena de entrada, troca de fase e o desenho das habilidades.
 	O servidor (SlimeHeroi) manda SlimeFx "heroi", nome, ...
@@ -74,7 +75,8 @@ local function ghost(size, cf)
 end
 -- faixa deitada: comeco em "from", vai na direcao dir (o desenho e horizontal: X da peca = comprimento)
 local function lineCF(from, dir, length)
-	return CFrame.fromMatrix(from + dir * length / 2 + Vector3.new(0, 0.35, 0), dir, Vector3.yAxis)
+	local mid = from + dir * length / 2 + Vector3.new(0, 0.35, 0)
+	return CFrame.lookAt(mid, mid + dir)
 end
 -- desenho em pe, com os pes no ponto
 local function stand(position, key, studs)
@@ -134,7 +136,7 @@ RunService.RenderStepped:Connect(function(dt)
 		if not state.beams then
 			state.beams, state.angle, state.born = {}, goal, os.clock()
 			for i = 1, n do
-				local p = ghost(Vector3.new(L, 0.2, 12), CFrame.new(part.Position))
+				local p = ghost(Vector3.new(12, 0.2, L), CFrame.new(part.Position))
 				state.beams[i] = { part = p, image = flat(p, "raio0") }
 			end
 		end
@@ -143,7 +145,7 @@ RunService.RenderStepped:Connect(function(dt)
 		local width = 12 * math.min(1, (os.clock() - state.born) / 0.15) * (1 + math.sin(os.clock() * 30) * 0.08)
 		for i, b in state.beams do
 			local a = state.angle + i * math.pi * 2 / n
-			b.part.Size = Vector3.new(L, 0.2, width)
+			b.part.Size = Vector3.new(width, 0.2, L)
 			b.part.CFrame = lineCF(floor, Vector3.new(math.cos(a), 0, math.sin(a)), L)
 			rect(b.image, math.floor(os.clock() * 16) % 2 == 0 and "raio0" or "raio1")
 		end
@@ -357,9 +359,9 @@ function ON.corte(spot, r, style) -- anel de corte: 2 crescentes girando no chao
 	end
 end
 function ON.fenda(from, dir, length, width, seconds, kind)
-	local p = ghost(Vector3.new(2, 0.2, width), lineCF(from, dir, 2))
+	local p = ghost(Vector3.new(width, 0.2, 2), lineCF(from, dir, 2))
 	local image = flat(p, kind == 1 and "fenda1" or "fenda0")
-	tween(p, 0.12, { Size = Vector3.new(length, 0.2, width), CFrame = lineCF(from, dir, length) })
+	tween(p, 0.12, { Size = Vector3.new(width, 0.2, length), CFrame = lineCF(from, dir, length) })
 	blink(WHITE, 0.35, 0.25)
 	task.delay(seconds, function()
 		tween(image, 0.4, { ImageTransparency = 1 })
