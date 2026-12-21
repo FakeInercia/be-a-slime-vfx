@@ -1,6 +1,10 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[REMAKE] Todos os inimigos e bosses no estilo "heróis sombrios":** 19 tipos de inimigo comum (com os 6 de Deserto e Natal), 11 deles com 3 evoluções, todos com animação de andar
+- **[NOVO] Animação própria para cada golpe dos bosses:** Rei (martelo, escudo no chão, escudo-torre, investida), Rainha (leque, investida, giro/tornado), Arquimago (conjurar, rajada, giro, teleporte), Cavaleiro de Metal (golpe, investida, conjurar, giro e tombo)
+- **[REMAKE] Arquimago só se move por teleporte** e cada forma dos bosses (fase 2 e infinito) tem cores e enfeites próprios
+- **[REMAKE] Cavaleiro de Metal:** 3 corpos diferentes (Lata, Aço, Negro)
 - **UPDATE 2 — janela de novidades nova** ("UPDATE 2 CHEGOU!"): Slimes Novos (Música, Golem, Doce, Abelha), Nova Ordem dos bosses e Status Novos. Os divinos ficam de fora das novidades (escondidos também das notas do jogo e da descrição)
 - **[NOVO] Códigos UPDATE2! e ELCODE:** 2.000 diamantes cada
 - **[NOVO] Nova ordem dos bosses (partida normal):** Rainha das Lâminas aos 5 min, Rei Paladino aos 10 e Arquimago do Vazio como boss final aos 15 (vida/dano seguem o horário; a Torre continua igual). Novos tipos internos nboss5 / nboss10 / nfinal
