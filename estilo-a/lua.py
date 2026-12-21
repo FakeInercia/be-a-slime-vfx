@@ -2,7 +2,7 @@ import json,numpy as np
 from PIL import Image
 from collections import Counter
 import colorsys
-ID={"boss_king_1":78344462332283,"boss_king_2":106441819398034,"boss_king_3":118123785993568,"boss_queen_1":122034802282209,"boss_queen_2":116716428524519,"boss_queen_3":124489053861087,"boss_mage_1":129991765523741,"boss_mage_2":101886486942812,"boss_mage_3":131151312402333,"boss_metal_1":133506397969620,"boss_metal_2":85962370866559,"boss_metal_3":100648878251343,"inimigos_1":111965205841206,"inimigos_2":94826794637687,"inimigos_3":121827321750122,"inimigos_4":103537778855204}
+ID={"boss_king_1":78344462332283,"boss_king_2":132561488190583,"boss_king_3":101357884312941,"boss_queen_1":122034802282209,"boss_queen_2":96668764061705,"boss_queen_3":94869755934826,"boss_mage_1":129991765523741,"boss_mage_2":71544296821782,"boss_mage_3":118238988214096,"boss_metal_1":133506397969620,"boss_metal_2":85962370866559,"boss_metal_3":100648878251343,"inimigos_1":85102770857081,"inimigos_2":116077346780259,"inimigos_3":95289016036896,"inimigos_4":103537778855204}
 M=json.load(open("sheets/meta.json"))["meta"]; out=[]
 S={k:Image.open(f"sheets/{k}.png") for k in ID}
 for k,m in M.items():

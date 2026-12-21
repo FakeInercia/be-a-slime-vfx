@@ -75,7 +75,7 @@ def nutcr(ph=None):
     c.line([(30,7),(38,9)],"1a0810",2); c.line([(45,9),(54,6)],"1a0810",2); c.poly([(30,14),(40,15),(52,13),(47,17),(40,16),(35,18)],["1a0810"],outline=False); c.ell(29,16,1,1,["f05050"]); 
     c.poly([(27,8),(26,-14),(56,-16),(55,6)],["0c0c14","1e1e2c","34344c","5a5a7c"]); c.poly([(25,3),(56,1),(57,8),(26,10)],GG); c.poly([(24,-15),(57,-18),(57,-12),(25,-10)],GG); c.poly([(41,-10),(45,-5),(41,0),(37,-5)],GG); c.ell(41,-5,1,1,RR); return c.img()
 # ---------- evolucoes: 2 = capa/adornos novos, 3 = chifres e chamas ----------
-def flame(c,x,y,h,col=("d04810","ff9020","ffe070"),o="7a1c08"): c.poly([(x-4,y+3),(x-4,y-h*.5),(x-1,y-h*.2),(x+1,y-h),(x+3,y-h*.4),(x+5,y-h*.6),(x+5,y+3)],list(col),out=o)
+def flame(*a,**k): pass  # (chamas removidas a pedido: ficavam estranhas)
 def horn(c,x,y,sd,L,r=None): c.poly([(x,y+4),(x+sd*L*.5,y+1),(x+sd*L*.8,y-L*.7),(x+sd*L*1.15,y-L*.1),(x+sd*L*.8,y+6),(x,y+8)],r or CL)
 def spike(c,x,y,dx,dy,r=None): c.poly([(x-3,y),(x+dx,y+dy),(x+3,y+1)],r or G["iron"])
 BF=("1c50c0","40a0ff","d0f4ff"); GF=("0c8038","40e080","e0ffd8"); PF=("6018a0","b850f0","f4d0ff")

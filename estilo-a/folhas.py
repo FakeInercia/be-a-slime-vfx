@@ -16,7 +16,7 @@ def deco(adds,maps):
         def __exit__(s,*a): C.img=s.o
     return X()
 n_=[0]
-def fl(c,x,y,h,col=None,o="7a1c08"): n_[0]+=1; flame(c,x,y,h+3*math.sin(n_[0]*1.7),*( (col,o) if col else ()))
+def fl(*a,**k): pass
 FORMS={
 "boss_king":(king_f,[None,(lambda c:(fl(c,98,-22,16),fl(c,58,26,12),fl(c,146,22,12)),[(RP,CR5)]),
   (lambda c:(fl(c,98,-22,24,BF,"0c2060"),fl(c,80,-8,14,BF,"0c2060"),fl(c,116,-8,14,BF,"0c2060"),fl(c,56,26,18,BF,"0c2060"),fl(c,148,20,18,BF,"0c2060"),horn(c,80,2,-1,20,CRM),horn(c,116,2,1,20,CRM)),[(KS,BLK),(RP,BLU),(FU,["1c1c2c","3c3c54","64648c","9c9cc8","dcdcff"])])]),
