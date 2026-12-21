@@ -13,10 +13,10 @@ def sab(c,x,y,ang,L,bend,w=5):
     P=lambda t,s:(x+u[0]*t+n[0]*s,y+u[1]*t+n[1]*s)
     c.poly([P(-2,-7),P(4,-9),P(2,0),P(4,9),P(-2,7)],GD); c.poly([P(-14,-2),P(-2,-2),P(-2,2),P(-14,2)],G["lea"]); q=P(-15,0); c.ell(q[0],q[1],2,2,EM)
 def queen2(ph=None):
-    c=C(196,170,34); X=98; q=ph or 0; an=0 if ph is None else 1; fl=lambda x,y:(x,y-an*(3+2.5*math.sin(q))); c.f=fl
+    c=C(204,204,72,4); X=98; q=ph or 0; an=0 if ph is None else 1; fl=lambda x,y:(x,y-an*(3+2.5*math.sin(q))); c.f=Gp(fl)
     # leque de espadas nas costas
     for a in (12,168,30,150,48,132,66,114,90):
-        L=86 if a==90 else 80; a_=a; a=90+(a-90)*(1+an*.05*math.sin(q)); sw(c,X+math.cos(math.radians(a))*20,58-math.sin(math.radians(a))*20,a,L-20,5,G["blade"] if (a_//18)%2 else ["26304c","4c5c80","8496b4","c4d4e8","ffffff"],None,GD,EM,hl=8)
+        L=86 if a==90 else 80; a_=a; a=90+(a-90)*(1+an*.05*math.sin(q)+P['fan']); sw(c,X+math.cos(math.radians(a))*(20+P['fr']),58-math.sin(math.radians(a))*(20+P['fr']),a,L-20,5,G["blade"] if (a_//18)%2 else ["26304c","4c5c80","8496b4","c4d4e8","ffffff"],None,GD,EM,hl=8)
     # plumas de fogo saindo do elmo
     for sd in(-1,1): 
         L=lambda p:[(X+sd*x,y) for x,y in p]
@@ -27,7 +27,7 @@ def queen2(ph=None):
     for j,(y,hw,L,n,w) in enumerate(rows):
         idx=sorted(range(n),key=lambda i:-abs(i-(n-1)/2))
         for i in idx:
-            t=(i/(n-1)-.5)*2; steel=(i+j)%2==0; wv=an*math.sin(q*1-i*.9+j*1.1); feather(c,X+t*hw+wv*1.5,y-abs(t)*3,L+(1-abs(t))*3+an*3*math.sin(q-i*.9+j*1.1+1),w,G["blade"] if steel else DT,lean=t*9+wv*7,rib="6a7894" if steel else DT[4],bias=-.8*t-.2)
+            t=(i/(n-1)-.5)*2; steel=(i+j)%2==0; wv=an*math.sin(q*1-i*.9+j*1.1)+P['flare']*.13; feather(c,X+t*hw+wv*1.5,y-abs(t)*3,L+(1-abs(t))*3+an*3*math.sin(q-i*.9+j*1.1+1),w,G["blade"] if steel else DT,lean=t*9+wv*7,rib="6a7894" if steel else DT[4],bias=-.8*t-.2)
         c.line([(X-hw,y-2),(X,y+2),(X+hw,y-2)],GD[1],3); c.line([(X-hw,y-3),(X,y+1),(X+hw,y-3)],GD[3])
     # corpete
     c.poly([(X-17,42),(X+17,42),(X+15,56),(X+11,64),(X+19,78),(X,86),(X-19,78),(X-11,64),(X-15,56)],DT)
@@ -37,10 +37,12 @@ def queen2(ph=None):
     for sd in(-1,1):
         L=lambda p:[(X+sd*x,y) for x,y in p]
         # sabre + manga + manopla
+        c.f=arm(X+sd*22,52,Gp(fl),'arm' if sd<0 else 'arm2')
         sab(c,X+sd*50,90,(200+an*7*math.sin(q+1) if sd<0 else -20-an*7*math.sin(q+1)),44,(-16 if sd<0 else 16),6)
         c.poly(L([(14,46),(28,46),(42,60),(52,82),(47,84),(50,104),(40,92),(36,104),(32,86),(24,92),(22,70)]),DT,bias=.3-.5*sd); c.line(L([(28,54),(40,68),(46,84)]),DT[4]); c.line(L([(24,60),(32,76),(36,96)]),DT[0],2); c.line(L([(26,58),(34,74),(38,92)]),DT[3])
         c.poly(L([(38,78),(49,76),(55,86),(50,95),(41,92)]),GD,bias=.4-.4*sd); 
         for k in range(3): c.line(L([(44+k*3,83+k),(47+k*3,92-k)]),GD[0])
+        c.f=Gp(fl)
         # ombreiras de laminas em 3 camadas
         for k,(dx,dy,LL) in enumerate(((36,50,30),(30,44,30),(23,40,26))):
             c.poly(L([(dx-12,dy+4),(dx-8,dy-6),(dx+2,dy-6),(dx+LL-4,dy-12+k*-5),(dx+10,dy+6),(dx,dy+12)]),G["blade"] if k==1 else DT,bias=.4-.5*sd); c.line(L([(dx-8,dy+2),(dx+4,dy),(dx+LL-10,dy-8-k*5)]),GD[3])
@@ -58,7 +60,7 @@ def queen2(ph=None):
 def fur(c,pts,ramp,n=2):
     c.poly(pts,ramp,bias=.2)
 def king2(ph=None):
-    c=C(196,170,32); up=body(ph,3,2); c.f=cape(ph,46,120,7)
+    c=C(204,204,72,4); up=body(ph,3,2); c.f=cape(ph,46,120,7)
     # capa
     c.poly([(54,40),(140,38),(158,70),(170,112),(160,122),(148,114),(136,124),(120,116),(64,122),(44,112)],RP,bias=-.9)
     for a,b in(((134,54),(150,114)),((144,58),(163,112)),((124,60),(134,118))): c.line([a,b],RP[0],2); c.line([(a[0]+2,a[1]),(b[0]+2,b[1])],RP[2])
@@ -73,17 +75,19 @@ def king2(ph=None):
     c.poly([(74,48),(98,58),(122,46),(120,62),(98,78),(76,64)],GD,bias=-.2); c.poly([(80,52),(98,62),(116,51),(114,60),(98,72),(81,62)],KS,bias=.3); c.poly([(98,56),(105,65),(98,75),(91,65)],["5a3408","f0a820","fff0a0","ffffff"])
     c.poly([(68,86),(132,83),(130,92),(70,95)],G["lea"]); c.poly([(88,82),(108,81),(110,97),(98,103),(87,98)],GD); c.poly([(98,85),(103,91),(98,98),(93,91)],RP[1:])
     c.poly([(74,95),(90,97),(98,103),(108,97),(124,93),(120,114),(113,106),(107,121),(98,110),(90,122),(84,108),(77,115)],RP); c.line([(98,105),(98,109)],GD[3]); c.line([(77,113),(84,106),(90,119),(98,108),(107,118),(113,104),(119,112)],GD[2]); 
-    c.f=staff(ph)
-    c.line([(156,34),(156,100)],"0d0b18",8); c.line([(156,34),(156,100)],G["wood"][2],6); c.line([(154,34),(154,100)],G["wood"][3],1)
-    for y in range(40,92,8): c.line([(153,y),(159,y+3)],GD[2],1)
-    c.poly([(150,28),(162,28),(160,36),(152,36)],GD); c.poly([(156,16),(162,24),(156,31),(150,24)],["5a3408","f0a820","fff0a0","ffffff"])
-    c.poly([(134,94),(178,94),(182,100),(182,120),(178,126),(134,126),(130,120),(130,100)],KS); 
-    for x in(130,170): c.poly([(x,92),(x+12,92),(x+12,128),(x,128)],GD); c.line([(x+3,94),(x+3,126)],GD[4]); [c.ell(x+7,y,1,1,GD[2:]) for y in(98,110,122)]
-    c.poly([(156,99),(165,110),(156,121),(147,110)],GD); c.poly([(156,103),(162,110),(156,117),(150,110)],["5a3408","f0a820","fff0a0","ffffff"])
-    for l in([(184,96),(190,90),(187,99),(194,95)],[(126,96),(120,91),(123,100)],[(168,88),(172,80),(175,86),(180,78)]): c.line(l,"0d0b18",3); c.line(l,"ffe060",1)
-    # braco direito apoiado no cabo
-    limb(c,(136,54),(152,68),11,8,KS,bias=-.4); limb(c,(152,70),(157,52),8,7,GD); c.line([(147,64),(163,66)],GD[0]); c.poly([(148,38),(163,38),(166,46),(163,54),(149,54),(146,46)],KS,bias=.5); 
-    for y in(42,46,50): c.line([(149,y),(163,y)],KS[0])
+    def ham_():
+        c.f=arm(138,54,staff(ph),'arm2')
+        c.line([(156,34),(156,100)],"0d0b18",8); c.line([(156,34),(156,100)],G["wood"][2],6); c.line([(154,34),(154,100)],G["wood"][3],1)
+        for y in range(40,92,8): c.line([(153,y),(159,y+3)],GD[2],1)
+        c.poly([(150,28),(162,28),(160,36),(152,36)],GD); c.poly([(156,16),(162,24),(156,31),(150,24)],["5a3408","f0a820","fff0a0","ffffff"])
+        c.poly([(134,94),(178,94),(182,100),(182,120),(178,126),(134,126),(130,120),(130,100)],KS); 
+        for x in(130,170): c.poly([(x,92),(x+12,92),(x+12,128),(x,128)],GD); c.line([(x+3,94),(x+3,126)],GD[4]); [c.ell(x+7,y,1,1,GD[2:]) for y in(98,110,122)]
+        c.poly([(156,99),(165,110),(156,121),(147,110)],GD); c.poly([(156,103),(162,110),(156,117),(150,110)],["5a3408","f0a820","fff0a0","ffffff"])
+        for l in([(184,96),(190,90),(187,99),(194,95)],[(126,96),(120,91),(123,100)],[(168,88),(172,80),(175,86),(180,78)]): c.line(l,"0d0b18",3); c.line(l,"ffe060",1)
+        # braco direito apoiado no cabo
+        limb(c,(136,54),(152,68),11,8,KS,bias=-.4); limb(c,(152,70),(157,52),8,7,GD); c.line([(147,64),(163,66)],GD[0]); c.poly([(148,38),(163,38),(166,46),(163,54),(149,54),(146,46)],KS,bias=.5); 
+        for y in(42,46,50): c.line([(149,y),(163,y)],KS[0])
+    if not P['front']: ham_()
     c.f=up
     for x,sd,b in((138,1,-.4),(58,-1,.4)):
         for k in(2,1,0): c.poly([(x-16+k*2,50+k*6),(x-13+k*2,36+k*7),(x,29+k*8),(x+13-k*2,36+k*7),(x+16-k*2,50+k*6),(x,58+k*6)],KS if k!=1 else GD,bias=b)
@@ -103,7 +107,8 @@ def king2(ph=None):
         c.poly([(98+sd*11-3,62),(98+sd*11+3,62),(98+sd*10,70)],GD)
     c.poly([(77,16),(74,-4),(83,2),(86,-12),(92,-3),(98,-24),(104,-3),(110,-12),(113,2),(122,-4),(119,16),(98,9)],GD); c.line([(78,14),(98,7),(118,14)],GD[4]); c.line([(80,10),(98,3),(116,10)],GD[0])
     for x,y,r in((98,-4,["5a0c18","e03848","ffc0b0"]),(85,2,RP[1:]),(111,2,RP[1:])): c.poly([(x,y-4),(x+3,y),(x,y+4),(x-3,y)],r)
-    c.f=(lambda x,y:(x+(0 if ph is None else 2*math.cos(ph)),y-(0 if ph is None else 3+3*math.sin(ph))))
+    if P['front']: ham_()
+    c.f=Gp(lambda x,y:(34+(x-34)*P['shs']+P['shx']+(0 if ph is None else 2*math.cos(ph)*P['stride']),78+(y-78)*P['shs']+P['shy']-(0 if ph is None else (3+3*math.sin(ph))*P['stride'])))
     o=[(6,46),(18,38),(34,28),(50,38),(62,46),(63,92),(52,112),(34,128),(16,112),(5,92)]; c.poly(o,GD)
     for p in([(34,30),(28,22),(34,10),(40,22)],[(6,60),(-1,56),(6,50)],[(62,60),(69,56),(62,50)],[(6,86),(-1,82),(6,76)],[(62,86),(69,82),(62,76)]): c.poly(p,GD)
     c.poly([(11,50),(34,36),(57,50),(57,90),(47,108),(34,119),(21,108),(11,90)],KS,bias=-.2); c.poly([(15,53),(34,41),(53,53),(53,88),(44,104),(34,113),(24,104),(15,88)],RP)

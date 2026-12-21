@@ -2,7 +2,7 @@ from b2 import *
 from est import knightA,archerA,vikingA,drip
 NV=["0c0e1c","1c2240","34406c","5a6ca0","90a4d0"]; CL=["4a3a34","8c7a68","c8b898","f0e8d0"]; RG=["1e140e","44301e","74542e","a88448","d8b870"]; BL=["100c18","241c30","40344e","66587a"]
 GE=["0c3820","1c8c48","60e080","d8ffd0"]; GG=["5a2c08","a8640c","f0b020","ffe060","fffbd0"]
-def N(): return C(92,90,22)
+def N(): return C(102,100,34,6)
 def lg(c,ph,x0,x1,hip,ramp,boot,w=5,amp=7,lift=6):
     for k,(x,b) in enumerate(((x1,-.7),(x0,.1))):
         c.f=leg(ph,k==0,hip,62,amp,lift); c.poly([(x-w+1,hip),(x+w-1,hip),(x+w-1,56),(x-w+1,56)],ramp,bias=b); c.poly([(x-w,53),(x+w,53),(x+w+1,62),(x-w-4,62),(x-w-3,58)],boot,bias=b)

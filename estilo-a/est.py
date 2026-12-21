@@ -19,7 +19,7 @@ def hatch(c,m,col):
     for y,x in zip(ys,xs):
         if (x+y)%2==0: c.a[y,x]=H(col)+(255,)
 def knightA(st="A",ph=None):
-    c=C(92,90,22); up=body(ph,2,1); c.f=cape(ph,24,62,4); A=st!="C"; T=st!="A"; arm=G["iron"] if A else ["2a2430","4c4654","807c88","b8b4b4","ece8dc"]; cl=G["red"] if A else G["goo"]
+    c=C(102,100,34,6); up=body(ph,2,1); c.f=cape(ph,24,62,4); A=st!="C"; T=st!="A"; arm=G["iron"] if A else ["2a2430","4c4654","807c88","b8b4b4","ece8dc"]; cl=G["red"] if A else G["goo"]
     c.poly([(36,20),(50,24),(58,38),(66,56),(58,53),(55,62),(48,54),(43,60),(36,50),(32,34)],cl)
     for a,b in(((44,28),(54,54)),((38,30),(44,54))): c.line([a,b],cl[0])
     c.f=lambda x,y:(x+(0 if ph is None else 2*math.cos(ph)),y-(0 if ph is None else abs(math.sin(ph))))
@@ -51,7 +51,7 @@ def knightA(st="A",ph=None):
         c.ell(27,40,3,3,G["goo"]); 
     return c.img()
 def archerA(st="A",ph=None):
-    c=C(92,90,22); up=body(ph,2,1); c.f=up; A=st!="C"; T=st!="A"; ck=G["leaf"] if A else G["blue"]
+    c=C(102,100,34,6); up=body(ph,2,1); c.f=up; A=st!="C"; T=st!="A"; ck=G["leaf"] if A else G["blue"]
     if T: jar(c,49,18,12,16)
     for i,x in enumerate((44,48,52)):
         c.line([(x-4,30),(x+4,8+i*3)],"8a5430",1); c.poly([(x+2,10+i*3),(x+5,3+i*3),(x+7,11+i*3)],G["red"] if A else G["goo"])
@@ -69,7 +69,7 @@ def archerA(st="A",ph=None):
     pts=[]; 
     for i in range(41):
         t=-1+i/20; pts.append((9+11*abs(t)**1.8+(3*math.sin(abs(t)*3)),33+t*31))
-    bow=Image.new("1",(92,90)); d=ImageDraw.Draw(bow); d.line([(c.f(x,y)[0],c.f(x,y)[1]+22) for x,y in pts],fill=1,width=3); c.paint(np.array(bow),G["wood"] if A else G["bone"])
+    bow=Image.new("1",(102,100)); d=ImageDraw.Draw(bow); d.line([(c.f(x,y)[0]+6,c.f(x,y)[1]+34) for x,y in pts],fill=1,width=3); c.paint(np.array(bow),G["wood"] if A else G["bone"])
     if A:
         for i in(4,9,31,36): x,y=pts[i]; c.poly([(x,y),(x-7,y-3 if i<20 else y+3),(x-2,y+3 if i<20 else y-3)],G["leaf"])
     else:
@@ -89,7 +89,7 @@ def archerA(st="A",ph=None):
         c.px("1a1018",(20,15),(20,16),(20,17),(26,15),(26,16),(26,17)); c.poly([(18,20),(30,19),(29,25),(24,27),(18,24)],G["goo"]); c.px("ff8a70",(18,18),(28,18))
     return c.img()
 def vikingA(st="A",ph=None):
-    c=C(92,90,22); up=rock(ph,42,62,4); c.f=up; A=st!="C"; T=st!="A"; fur=G["fur"] if A else ["3a2c3c","685468","a08ea0","d8ccd4","f8f0f0"]
+    c=C(102,100,34,6); up=rock(ph,42,62,4); c.f=up; A=st!="C"; T=st!="A"; fur=G["fur"] if A else ["3a2c3c","685468","a08ea0","d8ccd4","f8f0f0"]
     # machado no ombro
     c.line([(12,54),(66,6)],"0d0b18",5); c.line([(12,54),(66,6)],G["wood"][2],3); c.line([(12,53),(65,6)],G["wood"][3])
     c.poly([(58,13),(52,2),(64,-3),(76,2),(83,14),(80,27),(70,28),(66,18)],G["iron"] if A else G["blade"]); c.line([(76,3),(82,14),(79,26)],"ffffff",2); c.line([(60,8),(72,14)],G["iron"][1]); c.ell(66,9,2,2,G["gold"])
