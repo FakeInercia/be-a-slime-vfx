@@ -86,9 +86,10 @@ g=shift(285,0.8,-0.08)
 P={"o":"12082a","p":"5a2ac0","P":"8c5cf0","k":"0a1428","c":"40f0e0","C":"c8fff8","y":"ffe040","r":"ff3c6c","R":"ff9cb8","g":"50f070","s":"b0b4c8"}
 arc=["...oooooooooooo...","..oyyyyyyyyyyyyo..","..oyroyroyroyroo..",".oPooooooooooooPo.",".oPokkkkkkkkkkoPo.",".oPokckkkkkkrkoPo.",".oPokckkykkkrkoPo.",".oPokckkkkkkrkoPo.",".oPokkkkkkkkkkoPo.",".opoooooooooooopo.","oPPPPPPPPPPPPPPPPo","opprpppppppgpypppo","oooooooooooooooooo"]
 draw(g,arc,P,7,0)
-draw(g,[".oo.","oRro","orro",".os.",".os."],P,1,8)
-dot(g,[(6,19),(7,18),(25,18),(26,19)],"40f0e0")
-draw(g,["oooo","oyyo","oyyo","oooo"],P,27,6)
+# painel de comando no corpo: alavanca na esquerda e botoes na direita, presos na gosma
+panel=["..oo..............",".oRro.............",".orro.............","..os.......oo.oo..","oooooooooooyyogcoo","oPPPsPPPPPPPPPPPPo","oppppppppppppppppo",".oooooooooooooooo."]
+panel=["..oo..............",".oRro.............",".orro.............","..os..............","ooosoooooooooooooo","oPPsPPPrrPyyPccPPo","opppppprrpyypccppo",".oooooooooooooooo."]
+draw(g,panel,P,7,24)
 eyes(g,"40f0e0","0a1428","ffffff"); D2["fliperama"]=g
 # 8 TEIAS: rainha aranha (divino)
 g=shift(275,0.55,-0.2)
