@@ -1,6 +1,12 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[NOVO] Deusa Slime:** ela desce do céu no meio da partida e cada jogador escolhe 1 de 3 bênçãos, que valem até o fim da partida (Força +25% de dano, Fúria +20% de velocidade de tiro, Vida +30%, Vento +12% de velocidade, Tempo -15% de recarga da ult, Colosso +20% de tamanho, Cura +4 de vida por segundo, Sorte +30%). No máximo 2 vezes por partida
+- **[NOVO] Eventos aleatórios em todos os mapas**, um por vez: o primeiro entre 1:30 e 2:10, os outros a cada 1:50 a 2:50. Não começam com boss vivo, no Herói, na Torre nem na partida tutorial
+  - **Altar Amaldiçoado:** fique 8s no círculo enquanto a horda vem e ganhe um baú Raro ou melhor
+  - **Caçada:** um campeão marcado com 5x de vida. Mate em 30s e todo mundo ganha uma carta extra
+  - **Mercador Misterioso:** troque 20% da vida máxima por uma relíquia Épica, 2.000 moedas por uma Lendária, ou uma relíquia sua (sorteada) por outra 2 raridades acima
+- **Painel TESTE (Extras):** botões para começar cada evento. Scripts: SlimeEventos (servidor), Slimeeventos (cliente) e SlimeFolhaEventos (desenhos)
 - **[CORREÇÃO] Slimes corpo a corpo alcançam qualquer boss:** Metal Vivo, Sangue, Samurai e auras agora contam o tamanho do inimigo. Antes o Metal dava dano 0 em boss sozinho
 - **[REMAKE] Ults de Dragão, Hidra, Sangue, Fantasma e Tempestade** no pixel dos próprios slimes: chama saindo da boca, 3 cabeças de pescoço comprido, coração batendo com sangue escorrendo na tela, fantasminhas e nuvem com raios caindo
 - **[PATCH] Mais fracos:** Gravidade (dano 6 para 3,6 e só os 10 mais perto levam o dano cheio, o resto 40%), Tempo (o DoT vale 40% em boss) e a ult do Buraco Negro (engole até 60 inimigos, 120 com Maestria)
