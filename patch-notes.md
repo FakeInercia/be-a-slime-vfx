@@ -1,6 +1,7 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[REMAKE] Slime do Tempo:** o tiro dá pouco dano na hora e deixa um DoT de tempo que acumula até 5. A cada 10 acertos o tempo para sozinho por 1s. Na ult **Parar o Tempo** (5s, +0,3s por abate, até 10s) você quebra inimigos como estátuas encostando neles, os tiros ficam no ar e disparam todos juntos quando o tempo volta. A recarga da ult só conta depois da parada
 - **[REMAKE] Samurai Cibernético:** o golpe normal virou 3 espadadas em sequência (arco, horizontal e vertical, que vai bem mais longe). A ult agora é **Cem Cortes**: tudo fica preto e branco, com frames de impacto de anime, e cada 1% de energia vira 1 corte (de 1 a 100)
 - **[REMAKE] Ults do Multiverso, Luz, Lava e Raio** no pixel dos próprios slimes: portais, feixe em camadas, rio de lava rachado e raio que pula de inimigo em inimigo
 - **[PATCH] Escudeiros só defendem pra onde estão olhando** e demoram mais pra virar. Pegue eles pelas costas!
