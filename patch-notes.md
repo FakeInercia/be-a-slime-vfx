@@ -1,6 +1,7 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[REMAKE] Samurai Cibernético:** o golpe normal virou 3 espadadas em sequência (arco, horizontal e vertical, que vai bem mais longe). A ult agora é **Cem Cortes**: tudo fica preto e branco, com frames de impacto de anime, e cada 1% de energia vira 1 corte (de 1 a 100)
 - **[REMAKE] Ults do Multiverso, Luz, Lava e Raio** no pixel dos próprios slimes: portais, feixe em camadas, rio de lava rachado e raio que pula de inimigo em inimigo
 - **[PATCH] Escudeiros só defendem pra onde estão olhando** e demoram mais pra virar. Pegue eles pelas costas!
 - **[NOVO] BOSS O HERÓI LENDÁRIO (30 min do infinito, volta a cada 30 min mais forte):** 4,32 milhões de vida (100x o 3º boss), golpes comuns 300 e fortes 900 de dano, 3 fases com arte e moveset próprios (Herói, Escolhido, Corrompido), cena de entrada, trocas de fase em 66% e 33% que não dá pra pular, Carregar Save (+15% de vida, uma vez) e 5 baús na derrota. Imune a congelar e lentidão. Scripts: SlimeHeroi (servidor) e Slimeheroi (cliente)
