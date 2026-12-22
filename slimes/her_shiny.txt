@@ -1,0 +1,1 @@
+	falsoheroi = "0c0818,f43149,f9939f,9b1d2c,d02c44,ff6c74,dce8ff,8ca4d8,5c6c98,000000,d6caab,efebde,e2d9c2,50caff,b8eaff,70d4ff,30a6d8,5a9ab6,ffffff,3f88a7,ece6d7,dcd2b7,ff2c50,58c8ff,ffc0d0,ff9db8",

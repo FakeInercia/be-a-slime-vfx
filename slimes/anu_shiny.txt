@@ -1,0 +1,1 @@
+	anubis = "faf8f5,ded2bf,efe9e0,8c3c5c,36e2c3,acf3e6,da2a3f,e03c3c,18a48b,ea8591,000000,1fd9b8,d1bfa5,eee8df,ded2c0,c4ad8c,b42032,ffffff,ccb99d,eae2d6,d8c9b2,ff9db8",
