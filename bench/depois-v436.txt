@@ -1,0 +1,32 @@
+Medicao depois dos ajustes (22/12/2026). Metodo refeito: NAO comparar os numeros direto com h.txt/b.txt.
+slime min boss horda ult (dano por segundo)
+fogo 15 260 502 1443
+fogo 30 871 1329 3370
+sol 15 932 7011 12324
+sol 30 3369 33079 46876
+tempo 15 848 452 143
+tempo 30 3117 4049 1247
+gravidade 15 1061 9282 8790
+gravidade 30 2524 32451 33964
+buraconegro 15 439 1345 8351
+buraconegro 30 1165 4380 42362
+lua 15 2075 529 307
+lua 30 1389 1793 1735
+hidra 15 1217 1673 1900
+hidra 30 3145 5329 7346
+kraken 15 795 1088 2348
+kraken 30 1462 2696 9176
+invocador 15 1712 2230 4107
+invocador 30 4576 8028 14461
+aurora 15 367 689 2066
+aurora 30 929 1399 10134
+espelho 15 412 767 883
+espelho 30 630 1439 1217
+dragao 15 327 442 1964
+dragao 30 951 2030 5255
+metal 15 917 1831 4549
+metal 30 3225 7245 18233
+sangue 15 417 1289 2129
+sangue 30 965 5350 7224
+samurai 15 755 2831 2677
+samurai 30 2421 12248 6688

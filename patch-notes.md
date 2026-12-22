@@ -1,6 +1,10 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[CORREÇÃO] Slimes corpo a corpo alcançam qualquer boss:** Metal Vivo, Sangue, Samurai e auras agora contam o tamanho do inimigo. Antes o Metal dava dano 0 em boss sozinho
+- **[REMAKE] Ults de Dragão, Hidra, Sangue, Fantasma e Tempestade** no pixel dos próprios slimes: chama saindo da boca, 3 cabeças de pescoço comprido, coração batendo com sangue escorrendo na tela, fantasminhas e nuvem com raios caindo
+- **[PATCH] Mais fracos:** Gravidade (dano 6 para 3,6 e só os 10 mais perto levam o dano cheio, o resto 40%), Tempo (o DoT vale 40% em boss) e a ult do Buraco Negro (engole até 60 inimigos, 120 com Maestria)
+- **[PATCH] Mais fortes:** Lua (dano 2 para 3, um raio a mais por fase, até 4, e +12% de dano por inimigo atravessado, até 10), Hidra (dano 0,5 para 0,7, alcance maior e na ult as 3 cabeças cospem), Kraken (dano 2,2 para 3, a tinta espirra em volta e os tentáculos batem em área), Invocador (2 aliados por portal, começa invocando e cada aliado deixa o bando 3% mais forte, até 60%), Aurora (dano 2 e +1 de perfuração), Espelho (dano 2,2) e Dragão (dano 0,5 para 0,75, alcance um pouco maior)
 - **[NOVO] Vencer o Herói Lendário:** título MATADOR DE LENDAS e 10.000 diamantes (só na primeira vez) e ranking VS HERÓI, de quem vence mais rápido sozinho
 - **[NOVO] Tempo da luta com o boss** embaixo do timer. Depois de 2 min com o boss vivo, os inimigos comuns param de dar XP e baú ("LENTO! SEM XP")
 - **[PATCH] Aviso da sorte global** saiu de cima do perfil e do ranking: agora fica na pílula verde do menu

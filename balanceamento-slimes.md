@@ -57,6 +57,32 @@ Todos com o mesmo nível e itens, 1 estrela, sem maestria, sem evolução e sem 
 | 9 | reimago | 432 | 1567 | 16153 | 498 | 2473 | 1470 | 12996 |
 | - | **mediana** | 302 | 834 | 9281 | 384 | 2438 | 2048 | 12440 |
 
-## Erro encontrado
+## Depois dos ajustes (22/12/2026, v436)
 
-Golpes corpo a corpo medem a distância até o centro do inimigo antes de atacar, sem contar o tamanho dele (`nearest` com `Elements.reach` no SlimeServer). Bosses são grandes, então o Metal Vivo não ataca um boss sozinho (dano 0). Pela conta, Metal e Sangue também não alcançam o Herói Lendário (tamanho 19). Não corrigido ainda.
+O teste foi refeito do zero, com inimigos parados e mais espalhados. **Não compare estes números direto com a tabela de cima.** Fogo e Sol não mudaram e servem de régua: no boss aos 30 min eles marcam cerca de 0,5x e 0,7x da tabela antiga; na horda, Fogo 0,1x e Sol 0,6x.
+
+| Slime | Boss 15 | Boss 30 | Horda 15 | Horda 30 | Ult 30 |
+|---|---|---|---|---|---|
+| fogo (régua) | 260 | 871 | 502 | 1329 | 3370 |
+| sol (régua) | 932 | 3369 | 7011 | 33079 | 46876 |
+| tempo | 848 | 3117 | 452 | 4049 | 1247 |
+| gravidade | 1061 | 2524 | 9282 | 32451 | 33964 |
+| buraconegro | 439 | 1165 | 1345 | 4380 | 42362 |
+| lua | 2075 | 1389 | 529 | 1793 | 1735 |
+| hidra (3 cabeças) | 1217 | 3145 | 1673 | 5329 | 7346 |
+| kraken | 795 | 1462 | 1088 | 2696 | 9176 |
+| invocador (12 s de preparo) | 1712 | 4576 | 2230 | 8028 | 14461 |
+| aurora | 367 | 929 | 689 | 1399 | 10134 |
+| espelho | 412 | 630 | 767 | 1439 | 1217 |
+| dragao | 327 | 951 | 442 | 2030 | 5255 |
+| metal | 917 | 3225 | 1831 | 7245 | 18233 |
+| sangue | 417 | 965 | 1289 | 5350 | 7224 |
+| samurai | 755 | 2421 | 2831 | 12248 | 6688 |
+
+- Lua, Kraken, Aurora e Espelho ainda saíram fracos, então subiram mais um pouco **depois** desta medida: Lua 2,4 para 3, Kraken 2,2 para 3, Aurora 1,6 para 2, Espelho 1,6 para 2,2. Esses valores finais não foram medidos.
+- A Lua foi medida no começo do ciclo, com poucos raios. Na Lua Cheia são 4.
+- Morte não mudou: é o slime mais raro.
+
+## Erro do corpo a corpo: corrigido
+
+O alvo agora é escolhido pela distância até o corpo do inimigo, não até o centro. Metal saiu de 0 para 3225 de dano por segundo em boss aos 30 min. Não testado contra o Herói (tamanho 19).
