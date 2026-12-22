@@ -1,6 +1,12 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[CORREÇÃO] Inglês e espanhol revisados:** todas as notas de versão, o quadro NOVIDADES, avisos de combate e textos do menu agora saem no idioma do jogador
+  - Notas de versões antigas no quadro NOVIDADES e o aviso "EVOLUÇÃO: NOME DA CARTA" apareciam em português
+  - Letras com acento agora sobem para maiúscula certa nos nomes traduzidos
+  - Scripts: Slimelang (cliente) e SlimeLangData3 (linhas novas de tradução entram aqui; o SlimeLangData2 está perto do limite)
+- **[PATCH] Quadro NOVIDADES e aviso da Update 2 atualizados:** 7 slimes novos, Deusa Slime, eventos aleatórios e ults novas. O aviso grande aparece mais uma vez para todo mundo
+- **[PATCH] O jogo agora conta 60 slimes**, com os secretos incluídos
 - **[NOVO] 7 slimes novos**, todos com shiny, 3 evoluções, Maestria e tradução:
   - **Pipoca (Comum):** milho que estoura no acerto e solta 3 pipocas, estouro em volta a cada 10 abates e ult Panela Quente (chuva de pipoca)
   - **Neve (Incomum):** bola que rola e cresce a cada inimigo, andar carrega um tiro gigante e ult Avalanche
