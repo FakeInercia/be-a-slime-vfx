@@ -1,0 +1,1 @@
+	maquinista = "e8e8f0,b8b8c8,14080c,5c5c70,2c2c38,dc745c,9c442c,ffc83c,101d16,44cb88,2b5842,2ea168,fff4b0,d88275,ffffff,4ad992,34634c,2ac477,ff9db8,888898",

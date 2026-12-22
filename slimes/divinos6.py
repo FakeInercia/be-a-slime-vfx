@@ -43,12 +43,16 @@ P={"o":"080810","k":"1c1c30","K":"3c3c60","y":"f0b428","Y":"fff0a0","d":"a87414"
 ear=["...oo...","..oKko..","..oKko..",".oKpko..",".oKpko..",".oKppko.","oKkppko.","oKkppkko","oyYyyyyo","oKkkkkko"]
 draw(g,ear,P,6,0);draw(g,mirror(ear),P,18,0)
 draw(g,[".oooooooooooooooooo.","oyYyybbyyyrryyybbyyo","oddybbdyyrRryydbbydo".replace("R","B"),".oooooooooooooooooo."],P,6,9)
-nem=["ooooo","oyyyo","obbbo","oyyyo","obbbo","oyyyo","obbbo","oyyyo","obbbo","oyyyo","obbbo","oyyyo","ooooo"]
-draw(g,nem,P,0,14);draw(g,nem,P,27,14)
+# nemes: o pano listrado cai pelo proprio corpo, dos dois lados do rosto
+def nem(x,y,c):
+    d=abs(x-15.5); edge=6.6+(y-13)*0.24
+    if y<13 or y>29 or d<edge: return None
+    if d<edge+1: return "080810"
+    k=(y+int(d*0.5))%4
+    return ("f0b428","d89c20","2c6cd8","2458b0")[k] if y<29 else "a87414"
+paint(g,nem)
 eyes(g,"f0b428","080810","fff0a0")
 b=body(g)
-for x,y in((8,22),(7,22),(6,23),(23,22),(24,22),(25,23)):
-    if b(x,y): g[y][x]="f0b428"
 draw(g,["..ooo..",".oyYyo.",".oy.yo.".replace(".y","oy"),".oyyyo.","oyyYyyo","oooyooo","..oyo.."],P,13,25)
 D2["anubis"]=g
 # 5 RABISCO: folha de caderno desenhada a lapis
