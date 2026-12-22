@@ -10,6 +10,7 @@
   - **Ninja (Lendário):** shuriken que vai e volta, clone que atrai e explode no dash e ult Mil Cortes
   - **Fliperama (Mítico):** bola que quica nas bordas da tela e fica mais forte, fases que aumentam o dano e ult Fase Bônus (pontos viram explosão)
   - Scripts: SlimeNovos (servidor, números na tabela N) e Slimenovos (cliente)
+- **[REMAKE] Tiro do Slime Lua:** os raios giram em volta do slime numa espiral de Arquimedes que vai abrindo, com um braço por fase da lua (dano 3 para 2,6, porque agora acerta em toda a volta)
 - **[NOVO] Deusa Slime:** ela desce do céu no meio da partida e cada jogador escolhe 1 de 3 bênçãos, que valem até o fim da partida (Força +25% de dano, Fúria +20% de velocidade de tiro, Vida +30%, Vento +12% de velocidade, Tempo -15% de recarga da ult, Colosso +20% de tamanho, Cura +4 de vida por segundo, Sorte +30%). No máximo 2 vezes por partida
 - **[NOVO] Eventos aleatórios em todos os mapas**, um por vez: o primeiro entre 1:30 e 2:10, os outros a cada 1:50 a 2:50. Não começam com boss vivo, no Herói, na Torre nem na partida tutorial
   - **Altar Amaldiçoado:** fique 8s no círculo enquanto a horda vem e ganhe um baú Raro ou melhor
