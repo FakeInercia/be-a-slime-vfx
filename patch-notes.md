@@ -1,6 +1,8 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[NOVO] Herói Lendário é 1 contra 1:** quando ele chega, os inimigos comuns somem e nada mais nasce até ele morrer (nem Ladrão Dourado, nem evento de mapa)
+- **[PATCH] Recordes de tempo acima de 30:00 viram 30:00** (geral, times, mapas, soma, por slime e semanal do Natal; a Torre não muda)
 - **[NOVO] Boss trava o timer:** o tempo da partida para enquanto houver boss vivo e volta a andar quando ele morre (normal e infinito; a Torre continua igual)
 - **[PATCH] Samurai Cibernético:** as 3 espadadas dão +30% de dano (a ult continua igual)
 - **[REMAKE] Slime do Tempo:** o tiro dá pouco dano na hora e deixa um DoT de tempo que acumula até 5. A cada 10 acertos o tempo para sozinho por 1s. Na ult **Parar o Tempo** (5s, +0,3s por abate, até 10s) você quebra inimigos como estátuas encostando neles, os tiros ficam no ar e disparam todos juntos quando o tempo volta. A recarga da ult só conta depois da parada
