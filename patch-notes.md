@@ -1,6 +1,10 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[NOVO] Vencer o Herói Lendário:** título MATADOR DE LENDAS e 10.000 diamantes (só na primeira vez) e ranking VS HERÓI, de quem vence mais rápido sozinho
+- **[NOVO] Tempo da luta com o boss** embaixo do timer. Depois de 2 min com o boss vivo, os inimigos comuns param de dar XP e baú ("LENTO! SEM XP")
+- **[PATCH] Aviso da sorte global** saiu de cima do perfil e do ranking: agora fica na pílula verde do menu
+- **[PATCH] Herói Lendário solta os 5 baús** mesmo depois dos 15 min
 - **[NOVO] Herói Lendário é 1 contra 1:** quando ele chega, os inimigos comuns somem e nada mais nasce até ele morrer (nem Ladrão Dourado, nem evento de mapa)
 - **[PATCH] Recordes de tempo acima de 30:00 viram 30:00** (geral, times, mapas, soma, por slime e semanal do Natal; a Torre não muda)
 - **[NOVO] Boss trava o timer:** o tempo da partida para enquanto houver boss vivo e volta a andar quando ele morre (normal e infinito; a Torre continua igual)
