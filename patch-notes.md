@@ -5,6 +5,7 @@
 - **[NOVO] 26 conquistas:** 21 dão diamantes (9.300 ao todo) e 5 liberam um slime. O que já estava feito é pago ao entrar. Partida no modo teste não conta
 - **[NOVO] Slimes de conquista:** 5 slimes novos deixam de sair no Summon para quem ainda não tem e são liberados por conquista, com cena própria. O Fliperama é um deles (andar 100 da Torre). Depois de liberado, ele entra no Summon daquela pessoa. Quem já tinha continua com ele
 - **[CORREÇÃO] Relíquia Tiro Dividido:** os pedaços contavam o dano do tiro duas vezes
+- **[CORREÇÃO] Dano contado duas vezes em evoluções:** Pedra Rolante (Golem) vai de 2,25x para 0,5x do dano do golpe, cada tiro do Reflexo Duplicado (Espelho) de 1,1x para 0,5x e o da Fenda Dimensional (Vazio) de 0,9x para 0,6x
 - **[PATCH] Casa de Doces (Slime Doce) mais fraca:** engole no máximo 25 inimigos (antes não tinha limite), puxa de mais perto (até 42 studs, antes passava de 120 com cartas de tamanho), dura 6s em vez de 8s, dano 14 para 12 e recarga de 40s para 50s, que só começa depois da explosão. Pegar o mesmo doce de novo renova os 10s em vez de somar o bônus
 - **[CORREÇÃO] Cartas nos slimes novos:** tamanho, velocidade de tiro, projétil extra, crítico e duração agora valem para todos os poderes deles
   - Panela Quente (Pipoca) contava o tamanho duas vezes
