@@ -1,6 +1,10 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[PATCH] Sorte base do Summon 3x maior:** Raro ou melhor sai 3x mais nos dois banners, sem evento. No Banner de Diamante os Raros deixam de sair: agora é Épico ou melhor. Eventos de sorte multiplicam por cima. A tela mostra as chances reais, também de cada divino
+- **[NOVO] 26 conquistas:** 21 dão diamantes (9.300 ao todo) e 5 liberam um slime. O que já estava feito é pago ao entrar. Partida no modo teste não conta
+- **[NOVO] Slimes de conquista:** 5 slimes novos deixam de sair no Summon para quem ainda não tem e são liberados por conquista, com cena própria. O Fliperama é um deles (andar 100 da Torre). Depois de liberado, ele entra no Summon daquela pessoa. Quem já tinha continua com ele
+- **[CORREÇÃO] Relíquia Tiro Dividido:** os pedaços contavam o dano do tiro duas vezes
 - **[PATCH] Casa de Doces (Slime Doce) mais fraca:** engole no máximo 25 inimigos (antes não tinha limite), puxa de mais perto (até 42 studs, antes passava de 120 com cartas de tamanho), dura 6s em vez de 8s, dano 14 para 12 e recarga de 40s para 50s, que só começa depois da explosão. Pegar o mesmo doce de novo renova os 10s em vez de somar o bônus
 - **[CORREÇÃO] Cartas nos slimes novos:** tamanho, velocidade de tiro, projétil extra, crítico e duração agora valem para todos os poderes deles
   - Panela Quente (Pipoca) contava o tamanho duas vezes
