@@ -1,6 +1,8 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[NOVO] Combos de coop:** quando seu amigo solta a ult, solte a sua em até 4s e as duas viram um poder só, com cena própria. São 22 combos especiais, como Furacão de Fogo (Fogo + Vento), Poça Elétrica (Água + Raio) e Rio de Mel (Doce + Abelha). Qualquer outra dupla também tem um combo. O primeiro libera com 1 min de partida, depois um a cada 3 min. O fichário ganhou a aba COMBOS, e alguns ficam em segredo até você descobrir
+- **[NOVO] Desafio do Dia:** 10 minutos com o mesmo slime, o mesmo mapa e a mesma regra para todo mundo. São 10 regras: Gigantes, Formigueiro, Só Dash, Slime de Vidro, Ult sem Parar, No Escuro, Batata Quente, Chuva de Baús, Troca-Troca e Chão de Lava. Terminar dá 300 diamantes, e dias seguidos aumentam o prêmio até 600. Tem ranking de abates do dia e troca à meia-noite (horário de Brasília)
 - **[NOVO] Slime Carteiro (Épico):** cartas que perseguem o inimigo. Uma encomenda aparece perto: pegue e corra até a caixa de correio em 14s. Cada entrega dá onda de choque, XP, +8% de dano e +3% de velocidade (até 10 seguidas); atrasou, perde metade. Ult Correio Aéreo. Evoluções: Entrega Explosiva, Rota Relâmpago e Encomenda Surpresa. Maestria: Correio Real
 - **[NOVO] Slime Camaleão (Mítico):** a língua engole um inimigo e você vira ele, com 7 formas e um ataque para cada uma. Guarda 2 e o dash troca. Ult Mil Faces. Evoluções: Quimera, Camuflagem e Barriga Cheia. Maestria: Mestre dos Disfarces
 - **[REMAKE] Som das partidas:** menos sons ao mesmo tempo. Tiros, ults e XP têm limite de vozes, som repetido fica mais baixo e não empilha, o fundo abaixa quando algo grande toca e os tons seguem a mesma escala. Slime Música: de 12 para 5 sons juntos em média. Carteiro: de 11 para 4
