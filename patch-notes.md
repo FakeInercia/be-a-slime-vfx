@@ -1,6 +1,13 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[NOVO] 23 relíquias com mecânica própria:** Pato de Borracha, Sapo de Bolso, Casca de Banana, Despertador, Megafone, Ovo Misterioso, Porquinho Cofre, Vara de Pesca, Fogos de Artifício, Dado do Destino, Bola de Demolição, Portal de Bolso, Vulcão de Feira, Globo de Neve, Contrato do Diabinho, Troféu de Caça, Vela da Última Hora, Caixa de Pandora, Coroa de Vidro, Lâmpada Mágica, Botão Vermelho, Espada na Pedra e Meteoro de Estimação. Agora são 92 relíquias
+- **[NOVO] Fusões:** 16 pares secretos de relíquias se juntam na partida e viram uma nova, com animação própria. O fichário ganhou a seção FUSÕES, que mostra na receita só o que você já descobriu
+- **[NOVO] Despertar:** a 3ª cópia de 26 relíquias antigas ganha um efeito visível
+- **[PATCH] Efeitos nos inimigos:** fogo, veneno, sangue e os outros aparecem em cima da cabeça, com o número de acúmulos. Vale também para a barra do boss
+- **[PATCH] Quadro NOVIDADES e aviso da Update 2** agora mostram as relíquias. O aviso grande aparece mais uma vez para todo mundo
+- **[CORREÇÃO] Tradução:** relíquias com mais de um efeito são traduzidas parte por parte, e nomes em maiúsculas com acento saem certos (ERUPÇÃO)
+  - Scripts: SlimeRelicNovas (servidor, números na tabela N), Slimerelq (cliente) e SlimeRelics (lista)
 - **[CORREÇÃO] Inglês e espanhol revisados:** todas as notas de versão, o quadro NOVIDADES, avisos de combate e textos do menu agora saem no idioma do jogador
   - Notas de versões antigas no quadro NOVIDADES e o aviso "EVOLUÇÃO: NOME DA CARTA" apareciam em português
   - Letras com acento agora sobem para maiúscula certa nos nomes traduzidos
