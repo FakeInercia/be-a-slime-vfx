@@ -1,6 +1,8 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[REMAKE] Tutorial do primeiro acesso:** a tela escurece e só o botão do passo fica aceso e clicável, com a ordem no topo: 1 SUMMON, 2 EQUIPAR, 3 JOGAR. A coleção abre sozinha no slime novo e fecha depois de equipar. O LOGIN DIÁRIO e as novidades esperam o tutorial e a primeira partida acabarem
+- **[CORREÇÃO] Tutorial para quem já joga:** se o salvamento demorasse a carregar, uma conta antiga podia cair no tutorial. Agora ele espera o salvamento, e quem já tem recorde nunca o vê
 - **[PATCH] Sorte base do Summon 3x maior:** Raro ou melhor sai 3x mais nos dois banners, sem evento. No Banner de Diamante os Raros deixam de sair: agora é Épico ou melhor. Eventos de sorte multiplicam por cima. A tela mostra as chances reais, também de cada divino
 - **[NOVO] 26 conquistas:** 21 dão diamantes (9.300 ao todo) e 5 liberam um slime. O que já estava feito é pago ao entrar. Partida no modo teste não conta
 - **[NOVO] Slimes de conquista:** 5 slimes novos deixam de sair no Summon para quem ainda não tem e são liberados por conquista, com cena própria. O Fliperama é um deles (andar 100 da Torre). Depois de liberado, ele entra no Summon daquela pessoa. Quem já tinha continua com ele
