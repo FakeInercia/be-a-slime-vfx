@@ -88,6 +88,18 @@ put("duble",I,56,102)
 for i,c in enumerate(("ff4860","ffd040","58c8ff","68e088")):
     I,d=new(10,10);d.polygon([(2,1),(8,3),(7,8),(1,6)],fill=H(c));S.paste(I,(92+i*11,102))
 CELLS["confete"]=(92,102,10,10,11)
+# camaleao virado em inimigo: olho de torre (sem pupila), pupila e rabo enrolado
+I,d=new(18,18);d.ellipse((1,1,16,16),fill=H("40c898"));d.ellipse((2,2,12,9),fill=H("90f4c8"));d.arc((1,1,16,16),20,160,fill=H("1c8468"),width=2);d.ellipse((5,5,12,12),fill=H("ffe860"));d.arc((5,5,12,12),20,160,fill=H("e8a030"));put("olho",ol(I,H("0c3c30")),0,140)
+I,d=new(7,7);d.ellipse((1,1,5,5),fill=H("101820"));d.point((2,2),fill=H("ffffff"));put("pupila",I,20,140)
+I,_=new(30,30)
+import math
+for q in range(400):
+    a=q/400*4.6*math.pi/1.5;r=13-q/400*11.5
+    x,y=15+math.cos(a)*r,15+math.sin(a)*r;w=3.4-q/400*1.8
+    for X in range(30):
+        for Y in range(30):
+            if (X-x)**2+(Y-y)**2<w*w: I.putpixel((X,Y),H(["40c898","f05ca0"][int(q/36)%2] if (Y-y)<w*.35 else ["1c8468","a83070"][int(q/36)%2]))
+put("rabo",ol(I,H("0c3c30")),30,140)
 S.resize((512,512),0).save("l5_fx.png")
 print({k:v for k,v in CELLS.items()})
 # TIROS 16x16

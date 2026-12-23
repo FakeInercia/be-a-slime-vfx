@@ -1,6 +1,10 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[NOVO] Slime Carteiro (Épico):** cartas que perseguem o inimigo. Uma encomenda aparece perto: pegue e corra até a caixa de correio em 14s. Cada entrega dá onda de choque, XP, +8% de dano e +3% de velocidade (até 10 seguidas); atrasou, perde metade. Ult Correio Aéreo. Evoluções: Entrega Explosiva, Rota Relâmpago e Encomenda Surpresa. Maestria: Correio Real
+- **[NOVO] Slime Camaleão (Mítico):** a língua engole um inimigo e você vira ele, com 7 formas e um ataque para cada uma. Guarda 2 e o dash troca. Ult Mil Faces. Evoluções: Quimera, Camuflagem e Barriga Cheia. Maestria: Mestre dos Disfarces
+- **[REMAKE] Som das partidas:** menos sons ao mesmo tempo. Tiros, ults e XP têm limite de vozes, som repetido fica mais baixo e não empilha, o fundo abaixa quando algo grande toca e os tons seguem a mesma escala. Slime Música: de 12 para 5 sons juntos em média. Carteiro: de 11 para 4
+- **[PATCH] O jogo agora conta 64 slimes**, com os secretos incluídos
 - **[REMAKE] Tutorial do primeiro acesso:** a tela escurece e só o botão do passo fica aceso e clicável, com a ordem no topo: 1 SUMMON, 2 EQUIPAR, 3 JOGAR. A coleção abre sozinha no slime novo e fecha depois de equipar. O LOGIN DIÁRIO e as novidades esperam o tutorial e a primeira partida acabarem
 - **[CORREÇÃO] Tutorial para quem já joga:** se o salvamento demorasse a carregar, uma conta antiga podia cair no tutorial. Agora ele espera o salvamento, e quem já tem recorde nunca o vê
 - **[PATCH] Sorte base do Summon 3x maior:** Raro ou melhor sai 3x mais nos dois banners, sem evento. No Banner de Diamante os Raros deixam de sair: agora é Épico ou melhor. Eventos de sorte multiplicam por cima. A tela mostra as chances reais, também de cada divino
