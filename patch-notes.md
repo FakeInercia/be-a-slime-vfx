@@ -1,6 +1,13 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[PATCH] Casa de Doces (Slime Doce) mais fraca:** engole no máximo 25 inimigos (antes não tinha limite), puxa de mais perto (até 42 studs, antes passava de 120 com cartas de tamanho), dura 6s em vez de 8s, dano 14 para 12 e recarga de 40s para 50s, que só começa depois da explosão. Pegar o mesmo doce de novo renova os 10s em vez de somar o bônus
+- **[CORREÇÃO] Cartas nos slimes novos:** tamanho, velocidade de tiro, projétil extra, crítico e duração agora valem para todos os poderes deles
+  - Panela Quente (Pipoca) contava o tamanho duas vezes
+  - Mil Cortes (Ninja) agora dá mais cortes com duração maior
+  - Fliperama: o que passa do limite de 14 bolas vira dano
+  - Coelhos do Mágico batem mais rápido com velocidade de tiro
+  - Gosma Duradoura aparece para o Mágico. Gosma Perfurante não aparece mais para quem já atravessa tudo
 - **[NOVO] 23 relíquias com mecânica própria:** Pato de Borracha, Sapo de Bolso, Casca de Banana, Despertador, Megafone, Ovo Misterioso, Porquinho Cofre, Vara de Pesca, Fogos de Artifício, Dado do Destino, Bola de Demolição, Portal de Bolso, Vulcão de Feira, Globo de Neve, Contrato do Diabinho, Troféu de Caça, Vela da Última Hora, Caixa de Pandora, Coroa de Vidro, Lâmpada Mágica, Botão Vermelho, Espada na Pedra e Meteoro de Estimação. Agora são 92 relíquias
 - **[NOVO] Fusões:** 16 pares secretos de relíquias se juntam na partida e viram uma nova, com animação própria. O fichário ganhou a seção FUSÕES, que mostra na receita só o que você já descobriu
 - **[NOVO] Despertar:** a 3ª cópia de 26 relíquias antigas ganha um efeito visível
