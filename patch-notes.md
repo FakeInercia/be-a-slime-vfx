@@ -2,7 +2,11 @@
 
 ## v1.3.0
 - **[PATCH] Coop muito mais difícil** (2 ou mais jogadores): inimigos comuns com 2,5x de vida no começo, subindo até 5x aos 3 min, e 50% mais dano. Bosses com 10x mais vida. Torre, Desafio do Dia e Herói Lendário não mudam
-- **[PATCH] Menos baús:** no coop, a chance de um inimigo comum soltar baú caiu para 1/4. As relíquias Olho do Vazio (1% para 0,5% por abate) e Mochila Aberta (+30/40/50% para +15/20/25%) dão metade, também sozinho
+- **[REMAKE] Baús de inimigo comum:** agora vêm por tempo, não por abate. Um a cada 2:30 sozinho e um a cada 5 min para o time no coop (cada jogador abre o seu), até os 15 min
+  - Ladrão Dourado: a cada 3:20 a 4:40 (antes 1:20 a 2:10), e um só por time no coop
+  - Olho do Vazio: 1 baú extra a cada 3 min (antes 1% por abate). Mochila Aberta: +15/20/25% (antes +30/40/50%). Sorte de baú e Mochila encurtam a espera
+- **[PATCH] Menos lag no servidor e na internet:** o cálculo das hordas grandes foi refeito e custa menos da metade. Máximo de inimigos vivos: 400 sozinho (era 500) e 450 no coop
+- **[PATCH] Desempenho EXTREMO ainda mais leve:** inimigos e tiros fora da tela são desligados, cada inimigo comum é uma imagem só e as estrelas de XP viram cubinhos coloridos
 - **[CORREÇÃO] Slime paralisado no coop:** depois de uma fusão de relíquias, o slime podia ficar sem andar até subir de nível. Agora ele volta a andar assim que a animação acaba
 - **[NOVO] Desempenho EXTREMO** (Configs > JOGO), para celular fraco: sem partículas, números de dano, tremor, enfeites, neve e areia. Inimigos comuns não têm animação, baús e fusões abrem na hora e os efeitos rodam em menos quadros. Os avisos de ataque dos bosses continuam. Liga junto o modo desempenho
 - **[PATCH] Jogo mais leve para todo mundo:**
