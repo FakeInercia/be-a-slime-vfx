@@ -1,6 +1,8 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[CORREÇÃO] Slime paralisado no coop:** depois de uma fusão de relíquias, o slime podia ficar sem andar até subir de nível. Agora ele volta a andar assim que a animação acaba
+- **[NOVO] Desempenho EXTREMO** (Configs > JOGO), para celular fraco: sem partículas, números de dano, tremor, enfeites, neve e areia. Inimigos comuns não têm animação, baús e fusões abrem na hora e os efeitos rodam em menos quadros. Os avisos de ataque dos bosses continuam. Liga junto o modo desempenho
 - **[PATCH] Jogo mais leve para todo mundo:**
   - A tela de Summon, mesmo fechada, era o script mais pesado da partida. Agora não gasta nada fechada
   - Enfeites do mapa, inimigos, estrelas de XP, explosões e números fora da tela não são mais desenhados nem animados
