@@ -1,6 +1,12 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[PATCH] Jogo mais leve para todo mundo:**
+  - A tela de Summon, mesmo fechada, era o script mais pesado da partida. Agora não gasta nada fechada
+  - Enfeites do mapa, inimigos, estrelas de XP, explosões e números fora da tela não são mais desenhados nem animados
+  - Partes escondidas do menu antigo pararam de rodar
+- **[PATCH] Modo desempenho mais forte** (Configs > JOGO, antes "Modo leve"): 80% menos enfeites, sem brilho de iluminação, menos explosões ao mesmo tempo, ícones de status só nos bosses, estrelas de XP paradas e inimigos animados em menos quadros
+- **[NOVO] Aviso de travamento:** se o jogo ficar lento por 10s, ele pergunta uma vez se você quer ligar o modo desempenho
 - **[REMAKE] Menu inicial:** bem mais limpo. Ficam na tela Jogar, Coop, Summon, Slimes, Desafio do Dia, Missões, Ranking, Loja e Mais, com botões maiores que afundam ao clicar. Seu slime equipado aparece grande, pulando numa ilha: toque nele para trocar
   - Conquistas, Talentos, Relíquias, Inimigos, Códigos, Novidades, Comunidade, Reportar Bug e Créditos foram para o botão MAIS
   - O ranking abre direto na classificação completa, e o Pacote Inicial fica na Loja
