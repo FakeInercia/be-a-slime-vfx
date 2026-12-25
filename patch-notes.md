@@ -1,6 +1,8 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[PATCH] Coop muito mais difícil** (2 ou mais jogadores): inimigos comuns com 2,5x de vida no começo, subindo até 5x aos 3 min, e 50% mais dano. Bosses com 10x mais vida. Torre, Desafio do Dia e Herói Lendário não mudam
+- **[PATCH] Menos baús:** no coop, a chance de um inimigo comum soltar baú caiu para 1/4. As relíquias Olho do Vazio (1% para 0,5% por abate) e Mochila Aberta (+30/40/50% para +15/20/25%) dão metade, também sozinho
 - **[CORREÇÃO] Slime paralisado no coop:** depois de uma fusão de relíquias, o slime podia ficar sem andar até subir de nível. Agora ele volta a andar assim que a animação acaba
 - **[NOVO] Desempenho EXTREMO** (Configs > JOGO), para celular fraco: sem partículas, números de dano, tremor, enfeites, neve e areia. Inimigos comuns não têm animação, baús e fusões abrem na hora e os efeitos rodam em menos quadros. Os avisos de ataque dos bosses continuam. Liga junto o modo desempenho
 - **[PATCH] Jogo mais leve para todo mundo:**
