@@ -1,6 +1,10 @@
 # Patch notes (Be a slime)
 
 ## v1.3.0
+- **[NOVO] Evoluções na tela SLIMES:** o botão rosa EVOLUÇÕES mostra as 3 cartas de evolução do slime. Slime que você ainda não tem mostra "???"
+- **[NOVO] Começo de partida mais forte:** toda partida tem um baú garantido com 1 minuto. Na partida tutorial ele é Raro ou melhor, e aos 2:30 você escolhe uma evolução de presente
+- **[CORREÇÃO] Cartas de evolução:** o texto passava do tamanho da carta. O quadro do texto cresceu e a letra encolhe quando precisa, nos 3 idiomas. Vale para as outras cartas também
+- **[NOVO] Página do jogo em inglês e espanhol**
 - **[PATCH] Coop muito mais difícil** (2 ou mais jogadores): inimigos comuns com 2,5x de vida no começo, subindo até 5x aos 3 min, e 50% mais dano. Bosses com 10x mais vida. Torre, Desafio do Dia e Herói Lendário não mudam
 - **[REMAKE] Baús de inimigo comum:** agora vêm por tempo, não por abate. Um a cada 1:15 sozinho e um a cada 2:30 para o time no coop (cada jogador abre o seu), até os 15 min
   - Ladrão Dourado: a cada 1:40 a 2:20 (antes 1:20 a 2:10), e um só por time no coop
