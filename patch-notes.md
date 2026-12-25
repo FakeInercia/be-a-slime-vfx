@@ -2,8 +2,8 @@
 
 ## v1.3.0
 - **[PATCH] Coop muito mais difícil** (2 ou mais jogadores): inimigos comuns com 2,5x de vida no começo, subindo até 5x aos 3 min, e 50% mais dano. Bosses com 10x mais vida. Torre, Desafio do Dia e Herói Lendário não mudam
-- **[REMAKE] Baús de inimigo comum:** agora vêm por tempo, não por abate. Um a cada 2:30 sozinho e um a cada 5 min para o time no coop (cada jogador abre o seu), até os 15 min
-  - Ladrão Dourado: a cada 3:20 a 4:40 (antes 1:20 a 2:10), e um só por time no coop
+- **[REMAKE] Baús de inimigo comum:** agora vêm por tempo, não por abate. Um a cada 1:15 sozinho e um a cada 2:30 para o time no coop (cada jogador abre o seu), até os 15 min
+  - Ladrão Dourado: a cada 1:40 a 2:20 (antes 1:20 a 2:10), e um só por time no coop
   - Olho do Vazio: 1 baú extra a cada 3 min (antes 1% por abate). Mochila Aberta: +15/20/25% (antes +30/40/50%). Sorte de baú e Mochila encurtam a espera
 - **[PATCH] Menos lag no servidor e na internet:** o cálculo das hordas grandes foi refeito e custa menos da metade. Máximo de inimigos vivos: 400 sozinho (era 500) e 450 no coop
 - **[PATCH] Desempenho EXTREMO ainda mais leve:** inimigos e tiros fora da tela são desligados, cada inimigo comum é uma imagem só e as estrelas de XP viram cubinhos coloridos
